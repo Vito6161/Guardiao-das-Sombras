@@ -1,10 +1,10 @@
 fileFormatVersion: 2
-guid: 51affaf0d00653649a6351b12429e2ef
+guid: 4ca290696f2237340ba3db028b4b55bb
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: -6351120474863529285
-    second: estalactite (1)_0
+      213: -8828940933760752705
+    second: estalactite01_0
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -51,7 +51,7 @@ TextureImporter:
   spriteMeshType: 1
   alignment: 0
   spritePivot: {x: 0.5, y: 0.5}
-  spritePixelsToUnits: 100
+  spritePixelsToUnits: 57
   spriteBorder: {x: 0, y: 0, z: 0, w: 0}
   spriteGenerateFallbackPhysicsShape: 1
   alphaUsage: 1
@@ -75,7 +75,7 @@ TextureImporter:
     maxTextureSize: 2048
     resizeAlgorithm: 0
     textureFormat: -1
-    textureCompression: 0
+    textureCompression: 2
     compressionQuality: 50
     crunchedCompression: 0
     allowsAlphaSplitting: 0
@@ -126,7 +126,7 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: estalactite (1)_0
+      name: estalactite01_0
       rect:
         serializedVersion: 2
         x: 0
@@ -141,8 +141,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: bb29c0ae3994cd7a0800000000000000
-      internalID: -6351120474863529285
+      spriteID: fb3e84c9ffc497580800000000000000
+      internalID: -8828940933760752705
       vertices: []
       indices: 
       edges: []
@@ -161,7 +161,7 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      estalactite (1)_0: -6351120474863529285
+      estalactite01_0: -8828940933760752705
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

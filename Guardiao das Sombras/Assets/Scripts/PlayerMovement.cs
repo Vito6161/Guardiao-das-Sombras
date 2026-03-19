@@ -1,6 +1,7 @@
-using System.Diagnostics;
+//using System.Diagnostics;
 using Unity.VisualScripting;
 using UnityEngine;
+using System;
 
 public class PlayerMovement : MonoBehaviour
 {
@@ -30,6 +31,7 @@ public class PlayerMovement : MonoBehaviour
         sr = GetComponent<SpriteRenderer>();
     }
     
+    
     void Update()
     {
         movement = Input.GetAxisRaw("Horizontal");
@@ -42,7 +44,7 @@ public class PlayerMovement : MonoBehaviour
 
         if(Input.GetKeyDown(KeyCode.Space) && Groundcheck())
         {
-            rb.AddForce(new Vector2(rb.linearVelocityX, jumpForce));
+            rb.linearVelocity = new Vector2(rb.linearVelocity.x, jumpForce);
         }
 
         
@@ -53,14 +55,7 @@ public class PlayerMovement : MonoBehaviour
 
     }
 
-/*
-    void Flip()
-    {
-        if(movement > 0) direction = 1;
-        else if (movement < 0) direction = -1;
 
-        transform.localScale = new Vector3(direction, 1, 1);
-    }*/
 
     bool Groundcheck()
     {
