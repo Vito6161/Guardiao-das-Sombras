@@ -14,6 +14,13 @@ public class PlayerMovement : MonoBehaviour
     private int circleSize = 10;
     private int direction = 1;
 
+    [SerializeField] private float recuo;
+    public float recuoCounter;
+    public float recuoTempo;
+    public bool isRecuando = false;
+
+    public bool recuoDireita;
+
     [Header("Movimentação")]
     [SerializeField] private float speed = 15;
     [SerializeField] private float jumpForce = 200;
@@ -40,7 +47,15 @@ public class PlayerMovement : MonoBehaviour
 
     void FixedUpdate()
     {
-        rb.linearVelocity = new Vector2(movement * speed, rb.linearVelocityY);
+        if(recuoCounter <= 0)
+        {
+            sr.color = Color.white;
+            rb.linearVelocity = new Vector2(movement * speed, rb.linearVelocityY);
+        }
+        else
+        {
+            Recuo();
+        }
 
         if(Input.GetKeyDown(KeyCode.Space) && Groundcheck())
         {
@@ -53,6 +68,16 @@ public class PlayerMovement : MonoBehaviour
 
         transform.localScale = new Vector3(direction, 1, 1);
 
+    }
+
+    void Recuo()
+    {
+        if(recuoDireita) { rb.linearVelocity = new Vector2(-recuo * 2, recuo); } //vai pra direita
+        else { rb.linearVelocity = new Vector2(recuo * 2, recuo); } //vai pra esquerda
+
+        sr.color = Color.red;
+
+        recuoCounter -= Time.deltaTime;
     }
 
 
