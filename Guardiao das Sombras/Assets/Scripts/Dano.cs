@@ -73,20 +73,6 @@ public class Dano : MonoBehaviour
         {
             Vida x = i.GetComponent<Vida>();
             x.setVida(dano);
-
-            EnemyMovement Emove = i.GetComponent<EnemyMovement>();
-
-            
-            Emove.recuoCounter = Emove.recuoTempo;
-
-            if(i.transform.position.x >= transform.position.x)
-            {
-                Emove.recuoDireita = true;
-            }
-            else if(i.transform.position.x < transform.position.x)
-            {
-                Emove.recuoDireita = false;
-            }
             
             paradinha = temp;
             isAtacando = true;

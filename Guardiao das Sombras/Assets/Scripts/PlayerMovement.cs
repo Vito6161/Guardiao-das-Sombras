@@ -22,12 +22,12 @@ public class PlayerMovement : MonoBehaviour
     public bool recuoDireita;
 
     [Header("Movimentação")]
-    [SerializeField] private float speed = 15;
-    [SerializeField] private float jumpForce = 200;
+    [SerializeField] private float speed;
+    [SerializeField] private float jumpForce;
 
 
     [Header("Groundcheck")]
-    [SerializeField] float circleRadius = 0.2f;
+    [SerializeField] float circleRadius;
     [SerializeField] Transform colliderCheck;
     [SerializeField] LayerMask ground;
     

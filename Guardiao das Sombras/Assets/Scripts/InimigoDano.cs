@@ -1,9 +1,13 @@
+using System.Collections;
+using Unity.VisualScripting;
 using UnityEngine;
+using System;
 
 public class InimigoDano : MonoBehaviour
 {
 
     [SerializeField] int dano;
+    [SerializeField] bool isTrigger;
 
     GameObject player;
     PlayerMovement move;
@@ -13,6 +17,11 @@ public class InimigoDano : MonoBehaviour
     public bool isAtacando = false;
     public float paradinha = 0.5f;
     private float temp;
+
+
+
+    private float delay = 1f;
+    private float contador;
 
     void Start()
     {
@@ -29,6 +38,31 @@ public class InimigoDano : MonoBehaviour
         {
             CausarDano();
         }
+    }
+
+    void OnTriggerEnter2D(Collider2D other)
+    {
+        if(other.gameObject.tag == "Player" && isTrigger)
+        {
+            CausarDano();
+        }
+    }
+
+    void OnTriggerStay2D(Collider2D other)
+    {
+        if(other.gameObject.tag == "Player" && isTrigger && contador == 0)
+        {
+            CausarDano();
+        }
+
+        contador += Time.deltaTime;
+
+        if (contador >= delay)
+        {
+            contador = 0;
+        }
+
+
     }
 
     void CausarDano() //função dos inimios

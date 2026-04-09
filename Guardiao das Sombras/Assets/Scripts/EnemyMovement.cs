@@ -1,4 +1,5 @@
 using System;
+using System.Collections;
 using Unity.Mathematics;
 using Unity.VisualScripting;
 //using UnityEditor.Rendering;
@@ -6,69 +7,52 @@ using UnityEngine;
 
 public class EnemyMovement : MonoBehaviour
 {
-   
+   #region Atributos
     private Vida vida;
     private InimigoDano dano;
-    [SerializeField] float velocidade;
+    [SerializeField] public float velocidade;
     [SerializeField] private Transform patrulha1;
     [SerializeField] private Transform patrulha2;
     [SerializeField] private bool voa;
     [SerializeField] private GameObject area;
-
-    [SerializeField] private float recuo;
-    public float recuoCounter;
-    public float recuoTempo;
-    public bool isRecuando = false;
-
-    public bool recuoDireita;
     private TriggerArea colliderArea;
 
 
     private bool isPerseguindo = false;
     private GameObject player;
 
-    private Rigidbody2D rb;
-
-    private SpriteRenderer sr;
-
 
     bool ponto1 = false;
 
+#endregion
 
-    void Start()
+    public void Start()
     {
         player = GameObject.FindGameObjectWithTag("Player");
         colliderArea = area.GetComponent<TriggerArea>();
         vida = GetComponent<Vida>();
         dano = GetComponent<InimigoDano>();
-        rb = GetComponent<Rigidbody2D>();
-        sr = GetComponent<SpriteRenderer>();
-
 
     }
     
     void Update()
     {
+        Decidir();
+    }
+
+    public void Decidir()
+    {
         if(colliderArea.naArea)
         {
-            isPerseguindo = true;
+            Perseguir();
         }
         else if(!colliderArea.naArea)
-        {
-            isPerseguindo = false;
-        }
-
-        if(isPerseguindo)
-        {
-            Perseguir();  
-        }
-        else
         {
             Patrulha();
         }
     }
 
-    void Patrulha()
+    public void Patrulha()
     {
 
         if(!ponto1)
@@ -100,7 +84,7 @@ public class EnemyMovement : MonoBehaviour
     }
 
 
-    void Perseguir()
+    public void Perseguir()
     {
         if(voa)
         {
@@ -121,7 +105,7 @@ public class EnemyMovement : MonoBehaviour
 
     }
 
-    void Andar(Vector2 position, Vector2 direção, float vel)
+    public void Andar(Vector2 position, Vector2 direção, float vel)
     {
         if(!dano.isAtacando)
         {
@@ -138,17 +122,8 @@ public class EnemyMovement : MonoBehaviour
         }
     }
 
-    void Recuo()
-    {
-        if(recuoDireita) { rb.linearVelocity = new Vector2(-recuo * 2, recuo); } //vai pra direita
-        else { rb.linearVelocity = new Vector2(recuo * 2, recuo); } //vai pra esquerda
 
-        sr.color = Color.red;
-
-        recuoCounter -= Time.deltaTime;
-    }
-
-    void Virar(float direção)
+    public void Virar(float direção)
     {
         if(transform.position.x < direção && transform.localScale.x < 0)
         {
@@ -164,6 +139,7 @@ public class EnemyMovement : MonoBehaviour
             transform.localScale = scale;
         }
     }
+
 
     
 }
