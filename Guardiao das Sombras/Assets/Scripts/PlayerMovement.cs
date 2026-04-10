@@ -8,7 +8,6 @@ public class PlayerMovement : MonoBehaviour
 
     private Rigidbody2D rb;
     private Transform transform;
-    private SpriteRenderer sr;
     private float movement;
 
     private int circleSize = 10;
@@ -35,7 +34,6 @@ public class PlayerMovement : MonoBehaviour
     {
         rb = GetComponent<Rigidbody2D>();
         transform = GetComponent<Transform>();
-        sr = GetComponent<SpriteRenderer>();
     }
     
     
@@ -49,7 +47,6 @@ public class PlayerMovement : MonoBehaviour
     {
         if(recuoCounter <= 0)
         {
-            sr.color = Color.white;
             rb.linearVelocity = new Vector2(movement * speed, rb.linearVelocityY);
         }
         else
@@ -74,8 +71,6 @@ public class PlayerMovement : MonoBehaviour
     {
         if(recuoDireita) { rb.linearVelocity = new Vector2(-recuo * 2, recuo); } //vai pra direita
         else { rb.linearVelocity = new Vector2(recuo * 2, recuo); } //vai pra esquerda
-
-        sr.color = Color.red;
 
         recuoCounter -= Time.deltaTime;
     }
