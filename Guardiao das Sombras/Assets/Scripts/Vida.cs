@@ -30,7 +30,7 @@ public class Vida : MonoBehaviour
         }
         
 
-        Debug.Log($"{gameObject} recebeu {quantidade} de dano");
+        //Debug.Log($"{gameObject} recebeu {quantidade} de dano");
     }
 
 

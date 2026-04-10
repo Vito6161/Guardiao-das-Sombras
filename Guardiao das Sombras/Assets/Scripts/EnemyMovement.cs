@@ -14,8 +14,7 @@ public class EnemyMovement : MonoBehaviour
     [SerializeField] private Transform patrulha1;
     [SerializeField] private Transform patrulha2;
     [SerializeField] private bool voa;
-    [SerializeField] private GameObject area;
-    private TriggerArea colliderArea;
+    [SerializeField] private TriggerArea colliderArea;
 
 
     private bool isPerseguindo = false;
@@ -29,7 +28,6 @@ public class EnemyMovement : MonoBehaviour
     public void Start()
     {
         player = GameObject.FindGameObjectWithTag("Player");
-        colliderArea = area.GetComponent<TriggerArea>();
         vida = GetComponent<Vida>();
         dano = GetComponent<InimigoDano>();
 
@@ -37,19 +35,27 @@ public class EnemyMovement : MonoBehaviour
     
     void Update()
     {
-        Decidir();
+       Decidir();
     }
 
     public void Decidir()
     {
-        if(colliderArea.naArea)
+
+        if(patrulha1 != null && patrulha2 != null)
         {
-            Perseguir();
+            if(colliderArea.naArea)
+            {
+                Perseguir();
+            }
+            else if(!colliderArea.naArea)
+            {
+                Patrulha();
+            }
         }
-        else if(!colliderArea.naArea)
-        {
-            Patrulha();
-        }
+        else return;
+
+
+
     }
 
     public void Patrulha()
@@ -120,6 +126,12 @@ public class EnemyMovement : MonoBehaviour
                 dano.isAtacando = false;
             }
         }
+    }
+
+    public void Andar(Vector2 position, Vector2 direção, float vel, bool noParadinha)
+    {
+        transform.position = Vector2.MoveTowards(position, direção, vel);
+
     }
 
 

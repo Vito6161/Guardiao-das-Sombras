@@ -10,32 +10,50 @@ public class MZGMovement : EnemyMovement
     private Vector3 posicaoFuga;
     private MZGrito zombie;
 
+    private bool decidirFuga = false;
+
     void Start()
     {
         player = GameObject.Find("Player").transform;
+        zombie = GetComponent<MZGrito>();
     }
 
-    // Update is called once per frame
-    void Update()
+    public void DefinirFuga()
     {
-        if(areFuga.naArea && !zombie.isAtacando)
-        {
-            if(transform.position.x < player.position.x)
-            {
-                posicaoFuga = fuga1.position;
-            }
-            else
-            {
-                posicaoFuga = fuga2.position;
-            }
 
-            zombie.isAndando = true;
-            base.Andar(transform.position, posicaoFuga, velocidade * Time.deltaTime);
+        if(!decidirFuga)
+        {
+            if(transform.position.x < player.position.x) posicaoFuga = transform.position - new Vector3(10f, 0, 0);
+            else posicaoFuga = transform.position + new Vector3(10f, 0, 0);
+            decidirFuga = true;
+
         }
+        
+        Fuga();
+    }
+
+
+    public void Fuga()
+    {
+
+        if(areFuga.naArea)
+        {
+            zombie.isAndando = true;
+
+            base.Andar(transform.position, posicaoFuga, velocidade * Time.deltaTime, true);
+            base.Virar(posicaoFuga.x);
+        }
+
 
         if(transform.position == posicaoFuga)
         {
             zombie.isAndando = false;
+            zombie.contadorAtaque = 0;
+            zombie.isAtacando = false;
+            decidirFuga = false;
+            base.Virar(player.position.x);
         }
     }
+
+
 }

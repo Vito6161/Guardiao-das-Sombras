@@ -25,7 +25,7 @@ public class InimigoDano : MonoBehaviour
 
     void Start()
     {
-        player = GameObject.Find("Player");
+        player = GameObject.FindGameObjectWithTag("Player");
         vida = player.GetComponent<Vida>();
         move = player.GetComponent<PlayerMovement>();
 
@@ -67,9 +67,11 @@ public class InimigoDano : MonoBehaviour
 
     void CausarDano() //função dos inimios
     {
-        vida.setVida(dano);
 
+        vida.setVida(dano);
+        
         move.recuoCounter = move.recuoTempo;
+        
 
         if(transform.position.x >= player.transform.position.x)
         {

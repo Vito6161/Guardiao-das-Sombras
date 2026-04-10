@@ -178,11 +178,11 @@ Transform:
   m_GameObject: {fileID: 148027694}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 2.5395126, y: 2.3556237, z: -0.037209984}
+  m_LocalPosition: {x: 6, y: 0, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
-  m_Father: {fileID: 1846641321}
+  m_Father: {fileID: 1497081201}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &250024936
 GameObject:
@@ -209,11 +209,11 @@ Transform:
   m_GameObject: {fileID: 250024936}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: -9.460487, y: 2.3556237, z: -0.037209984}
+  m_LocalPosition: {x: -6, y: 0, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
-  m_Father: {fileID: 1846641321}
+  m_Father: {fileID: 1497081201}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &269851620
 GameObject:
@@ -261,7 +261,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 0
+  m_IsActive: 1
 --- !u!4 &345244975
 Transform:
   m_ObjectHideFlags: 0
@@ -4047,8 +4047,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: cdcabd27727b3d04aab2b51e29f0218c, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  vida: 100
-  vidaMaxima: 100
+  vida: 99999
+  vidaMaxima: 99999
 --- !u!114 &592451431
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -4264,7 +4264,7 @@ MonoBehaviour:
   patrulha1: {fileID: 1625250579}
   patrulha2: {fileID: 638415851}
   voa: 0
-  area: {fileID: 935517743}
+  colliderArea: {fileID: 935517746}
 --- !u!61 &761201685
 BoxCollider2D:
   m_ObjectHideFlags: 0
@@ -4742,7 +4742,10 @@ Transform:
   m_Children:
   - {fileID: 1878364982}
   - {fileID: 1928552333}
+  - {fileID: 1994161625}
   - {fileID: 269851621}
+  - {fileID: 250024937}
+  - {fileID: 148027695}
   m_Father: {fileID: 1846641321}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!114 &1497081202
@@ -4761,7 +4764,7 @@ MonoBehaviour:
   patrulha1: {fileID: 0}
   patrulha2: {fileID: 0}
   voa: 0
-  area: {fileID: 1928552332}
+  colliderArea: {fileID: 1928552334}
   areFuga: {fileID: 1878364984}
   fuga1: {fileID: 250024937}
   fuga2: {fileID: 148027695}
@@ -4781,6 +4784,8 @@ MonoBehaviour:
   gritoPrefab: {fileID: 4735673784473371664, guid: ed6dc618d7a59064a92036cf4373b2a2, type: 3}
   posicaoGrito: {fileID: 269851621}
   tempoAtaque: 1.5
+  tempoDelay: 0.5
+  contadorAtaque: 0
   isAtacando: 0
   isAndando: 0
 --- !u!50 &1497081204
@@ -5057,7 +5062,7 @@ MonoBehaviour:
   patrulha1: {fileID: 657454898}
   patrulha2: {fileID: 553671506}
   voa: 1
-  area: {fileID: 1362079002}
+  colliderArea: {fileID: 1362079005}
 --- !u!114 &1697017703
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -5231,7 +5236,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!4 &1846641321
 Transform:
   m_ObjectHideFlags: 0
@@ -5241,13 +5246,11 @@ Transform:
   m_GameObject: {fileID: 1846641320}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: -39.22, y: -3.628, z: 0.037209984}
+  m_LocalPosition: {x: -24.04, y: -3.628, z: 0.037209984}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 1497081201}
-  - {fileID: 250024937}
-  - {fileID: 148027695}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &1878364981
@@ -5586,6 +5589,37 @@ EdgeCollider2D:
   m_AdjacentEndPoint: {x: 0, y: 0}
   m_UseAdjacentStartPoint: 0
   m_UseAdjacentEndPoint: 0
+--- !u!1 &1994161624
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1994161625}
+  m_Layer: 7
+  m_Name: PatrulhaPlaceHolder
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &1994161625
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1994161624}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: -1.041, y: 0.521, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 1497081201}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &2047340074
 GameObject:
   m_ObjectHideFlags: 0
@@ -5638,7 +5672,7 @@ MonoBehaviour:
   patrulha1: {fileID: 1525065922}
   patrulha2: {fileID: 2129981939}
   voa: 0
-  area: {fileID: 1412762242}
+  colliderArea: {fileID: 1412762244}
 --- !u!61 &2047340077
 BoxCollider2D:
   m_ObjectHideFlags: 0
