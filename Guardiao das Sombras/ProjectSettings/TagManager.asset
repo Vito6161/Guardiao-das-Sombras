@@ -42,5 +42,20 @@ TagManager:
   - name: Default
     uniqueID: 0
     locked: 0
+  - name: 1 Fundo
+    uniqueID: 214837629
+    locked: 0
+  - name: 2 Pilares
+    uniqueID: 2363544141
+    locked: 0
+  - name: 3 Arco
+    uniqueID: 73919777
+    locked: 0
+  - name: "4 Ch\xE3o"
+    uniqueID: 3132152567
+    locked: 0
+  - name: 5 Player
+    uniqueID: 436137345
+    locked: 0
   m_RenderingLayers:
   - Default

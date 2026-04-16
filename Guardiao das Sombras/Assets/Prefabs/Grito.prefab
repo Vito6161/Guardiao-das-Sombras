@@ -75,8 +75,8 @@ SpriteRenderer:
   m_AutoUVMaxDistance: 0.5
   m_AutoUVMaxAngle: 89
   m_LightmapParameters: {fileID: 0}
-  m_SortingLayerID: 0
-  m_SortingLayer: 0
+  m_SortingLayerID: 436137345
+  m_SortingLayer: 5
   m_SortingOrder: 0
   m_Sprite: {fileID: 7482667652216324306, guid: 311925a002f4447b3a28927169b83ea6, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 0.14901961}
@@ -149,6 +149,5 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   dano: 10
   isTrigger: 1
-  player: {fileID: 8419944393285866176, guid: e1930f71d4bd12a40bd3420b4f0bdde0, type: 3}
   isAtacando: 0
   paradinha: 0.5
