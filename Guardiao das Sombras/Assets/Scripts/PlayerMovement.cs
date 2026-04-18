@@ -69,8 +69,8 @@ public class PlayerMovement : MonoBehaviour
 
     void Recuo()
     {
-        if(recuoDireita) { rb.linearVelocity = new Vector2(-recuo * 2, recuo); } //vai pra direita
-        else { rb.linearVelocity = new Vector2(recuo * 2, recuo); } //vai pra esquerda
+        if(recuoDireita) { rb.linearVelocity = new Vector2(-recuo * 2, recuo - 0.5f); } //vai pra direita
+        else { rb.linearVelocity = new Vector2(recuo * 2, recuo - 0.5f); } //vai pra esquerda
 
         recuoCounter -= Time.deltaTime;
     }
