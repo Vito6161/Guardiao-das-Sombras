@@ -20,6 +20,9 @@ public class PlayerMovement : MonoBehaviour
 
     public bool recuoDireita;
 
+    [Header("Animação")]
+    [SerializeField] private Animator anim;
+
     [Header("Movimentação")]
     [SerializeField] private float speed;
     [SerializeField] private float jumpForce;
@@ -45,26 +48,42 @@ public class PlayerMovement : MonoBehaviour
 
     void FixedUpdate()
     {
-        if(recuoCounter <= 0)
-        {
-            rb.linearVelocity = new Vector2(movement * speed, rb.linearVelocityY);
-        }
-        else
-        {
-            Recuo();
-        }
+        if(recuoCounter <= 0) Andar(); // verifica se pode andar
+        else Recuo();
 
-        if(Input.GetKeyDown(KeyCode.Space) && Groundcheck())
-        {
-            rb.linearVelocity = new Vector2(rb.linearVelocity.x, jumpForce);
-        }
 
+        if(Input.GetKeyDown(KeyCode.Space) && Groundcheck()) Pulo(); // verifica o pulo
+
+        if(Groundcheck()) anim.SetBool("Pulando", false);
         
-        if(movement > 0) direction = 1;
+        
+        if(movement > 0) direction = 1; //essa e a proxima linha verificam a direção
         else if (movement < 0) direction = -1;
 
-        transform.localScale = new Vector3(direction, 1, 1);
+        transform.localScale = new Vector3(direction, 1, 1); //gira o player de acordo com a direção
 
+    }
+
+    void Andar()
+    {
+        rb.linearVelocity = new Vector2(movement * speed, rb.linearVelocityY);
+
+        if(movement == 0) //define os parametros para as animações
+        {
+            anim.SetBool("Andando", false); 
+            anim.SetBool("Idle", true);
+        }
+        else 
+        {
+            anim.SetBool("Andando", true); 
+            anim.SetBool("Idle", false);
+        }
+    }
+
+    void Pulo()
+    {
+        rb.linearVelocity = new Vector2(rb.linearVelocity.x, jumpForce);
+        anim.SetBool("Pulando", true);
     }
 
     void Recuo()
