@@ -41,7 +41,6 @@ public class Dano : MonoBehaviour
 
         if(Input.GetKeyDown(KeyCode.X) && Time.time >= proximoAtaque)
         {
-            Debug.Log("aaaaaa");
             proximoAtaque = Time.time + cooldown;
             anim.SetBool("Atacando", true);
             StartCoroutine(FimAnim());
@@ -51,7 +50,7 @@ public class Dano : MonoBehaviour
     
     void Melee() //ataque melee do player
     {
-        Debug.Log("ataque melee");
+        //Debug.Log("ataque melee");
 
         Collider2D[] inimigos = Physics2D.OverlapCircleAll(meleeCheck.position, tamanhoDetector, layerInimigos);
     

@@ -2,6 +2,7 @@
 using Unity.VisualScripting;
 using UnityEngine;
 using System;
+using System.Collections;
 
 public class PlayerMovement : MonoBehaviour
 {
@@ -19,6 +20,8 @@ public class PlayerMovement : MonoBehaviour
     public bool isRecuando = false;
 
     public bool recuoDireita;
+
+    private bool pulou;
 
     [Header("Animação")]
     [SerializeField] private Animator anim;
@@ -46,21 +49,30 @@ public class PlayerMovement : MonoBehaviour
 
         if(Input.GetKeyDown(KeyCode.Space) && Groundcheck()) Pulo(); // verifica o pulo
 
+        /*
+        if(Groundcheck()) pulou = false; // desativa a animação de pulo
+
+        if(pulou) anim.SetBool("Pulando", true);
+        else anim.SetBool("Pulando", false); //ativa e desativa a anim de pulo*/
+
     }
 
     void FixedUpdate()
     {
         if(recuoCounter <= 0) Andar(); // verifica se pode andar
         else Recuo();
-
-
-        if(Groundcheck()) anim.SetBool("Pulando", false);
         
         
         if(movement > 0) direction = 1; //essa e a proxima linha verificam a direção
         else if (movement < 0) direction = -1;
 
         transform.localScale = new Vector3(direction, 1, 1); //gira o player de acordo com a direção
+
+        if(pulou && Groundcheck()) 
+        {
+            pulou = false;
+            anim.SetBool("Pulando", false);
+        }
 
     }
 
@@ -84,6 +96,13 @@ public class PlayerMovement : MonoBehaviour
     {
         rb.linearVelocity = new Vector2(rb.linearVelocity.x, jumpForce);
         anim.SetBool("Pulando", true);
+        StartCoroutine(Tolerancia());
+    }
+
+    private IEnumerator Tolerancia()
+    {
+        yield return new WaitForSeconds(0.2f);
+        pulou = true;
     }
 
     void Recuo()

@@ -4,6 +4,8 @@ using UnityEngine;
 
 public class Vida : MonoBehaviour
 {
+    [SerializeField] Transform respawn;
+    [SerializeField] Animator anim;
 
     [Header("Vida")]
     [SerializeField] public int vida;
@@ -48,6 +50,21 @@ public class Vida : MonoBehaviour
 
     public void Morte()
     {
-        Destroy(gameObject);
+        if(gameObject.CompareTag("Player"))
+        {
+            anim.Play("Escurecendo");
+            StartCoroutine(Respawn());
+        }
+        else Destroy(gameObject);
+
+    }
+
+    IEnumerator Respawn()
+    {
+        yield return new WaitForSeconds(.1f);
+        
+        vida = vidaMaxima;
+        gameObject.transform.position = respawn.position;
+        anim.Play("Clareando");
     }
 }
