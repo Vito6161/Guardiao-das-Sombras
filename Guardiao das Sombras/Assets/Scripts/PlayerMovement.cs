@@ -44,6 +44,8 @@ public class PlayerMovement : MonoBehaviour
     {
         movement = Input.GetAxisRaw("Horizontal");
 
+        if(Input.GetKeyDown(KeyCode.Space) && Groundcheck()) Pulo(); // verifica o pulo
+
     }
 
     void FixedUpdate()
@@ -51,8 +53,6 @@ public class PlayerMovement : MonoBehaviour
         if(recuoCounter <= 0) Andar(); // verifica se pode andar
         else Recuo();
 
-
-        if(Input.GetKeyDown(KeyCode.Space) && Groundcheck()) Pulo(); // verifica o pulo
 
         if(Groundcheck()) anim.SetBool("Pulando", false);
         
