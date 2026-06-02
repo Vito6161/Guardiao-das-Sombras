@@ -27,8 +27,19 @@ public class SceneChanger : MonoBehaviour
         yield return new WaitForSeconds(atraso);
         player.position = newPlayerPosition;
         SceneManager.LoadScene(proximaCena);
+        SceneChangerOM.Teleport();
 
     }
 
     
+}
+
+public class SceneChangerOM
+{
+    public static event Action teleported;
+
+    public static void Teleport()
+    {
+        teleported?.Invoke();
+    }
 }

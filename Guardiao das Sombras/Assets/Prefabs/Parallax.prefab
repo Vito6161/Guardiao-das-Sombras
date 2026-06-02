@@ -585,6 +585,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 9071253008242287770}
+  - component: {fileID: 8460764226872219685}
   m_Layer: 0
   m_Name: Parallax
   m_TagString: Untagged
@@ -610,6 +611,19 @@ Transform:
   - {fileID: 3362738815874399950}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &8460764226872219685
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7089498820184091010}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 12e7b4a2166d6394d9abb7e0aead6b1a, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ParallaxTeleport
+  playerPosition: {fileID: 0}
 --- !u!1 &7719593763323790998
 GameObject:
   m_ObjectHideFlags: 0

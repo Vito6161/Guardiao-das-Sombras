@@ -61,10 +61,10 @@ public class Vida : MonoBehaviour
 
     IEnumerator Respawn()
     {
-        yield return new WaitForSeconds(.1f);
+        yield return new WaitForSeconds(.25f);
         
         vida = vidaMaxima;
         gameObject.transform.position = respawn.position;
-        anim.Play("Clareando");
+        //anim.Play("Clareando");
     }
 }

@@ -2,7 +2,7 @@ using UnityEngine;
 
 public class Parallax : MonoBehaviour
 {
-    private float lenght, startpos;
+    private float lenght, startposx, startposy;
 
     public GameObject cam;
     public float parallaxEffect;
@@ -10,7 +10,8 @@ public class Parallax : MonoBehaviour
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
-        startpos = transform.position.x;
+        startposx = transform.localPosition.x;
+        startposy = transform.localPosition.y;
         lenght = GetComponent<SpriteRenderer>().bounds.size.x;
         cam = GameObject.FindGameObjectWithTag("MainCamera");
     }
@@ -19,11 +20,12 @@ public class Parallax : MonoBehaviour
     void FixedUpdate()
     {
         float temp = (cam.transform.position.x * (1 - parallaxEffect));
-        float dist = (cam.transform.position.x * parallaxEffect);
+        float distx = (cam.transform.position.x * parallaxEffect);
+        float disty = (cam.transform.position.y * parallaxEffect);
         
-        transform.position = new Vector3(startpos + dist, transform.position.y, transform.position.z);
+        transform.localPosition = new Vector3(startposx + distx, startposy + disty, transform.localPosition.z);
         
-        if (temp > startpos + lenght) startpos += lenght;
-        else if (temp < startpos - lenght) startpos -= lenght;
+        if (temp > startposx + lenght) startposx += lenght;
+        else if (temp < startposx - lenght) startposx -= lenght;
     }
 }
