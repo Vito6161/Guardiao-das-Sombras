@@ -35,6 +35,14 @@ public class PlayerMovement : MonoBehaviour
     [SerializeField] float circleRadius;
     [SerializeField] Transform colliderCheck;
     [SerializeField] LayerMask ground;
+
+    public static PlayerMovement instance;
+
+     void Awake()
+    {
+        if(instance == null) instance = this;
+        else Destroy(gameObject);
+    }
     
     void Start()
     {

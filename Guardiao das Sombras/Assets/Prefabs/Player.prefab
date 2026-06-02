@@ -315,7 +315,7 @@ MonoBehaviour:
   recuoDireita: 0
   anim: {fileID: 8502798882726539600}
   speed: 10
-  jumpForce: 5
+  jumpForce: 6.7
   circleRadius: 0.15
   colliderCheck: {fileID: 5363616951217496624}
   ground:
