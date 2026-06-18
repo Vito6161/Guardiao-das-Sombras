@@ -13,7 +13,7 @@ public class Parallax : MonoBehaviour
         startposx = transform.localPosition.x;
         startposy = transform.localPosition.y;
         lenght = GetComponent<SpriteRenderer>().bounds.size.x;
-        cam = GameObject.FindGameObjectWithTag("MainCamera");
+        cam = GameObject.FindGameObjectWithTag("Main Camera");
     }
 
     // Update is called once per frame
@@ -25,7 +25,7 @@ public class Parallax : MonoBehaviour
         
         transform.localPosition = new Vector3(startposx + distx, startposy + disty, transform.localPosition.z);
         
-        if (temp > startposx + lenght) startposx += lenght;
-        else if (temp < startposx - lenght) startposx -= lenght;
+        if (temp > startposx + lenght) {startposx += lenght; Debug.Log("Teleportou1");}
+        else if (temp < startposx - lenght) {startposx -= lenght; Debug.Log("Teleportou2");}
     }
 }
