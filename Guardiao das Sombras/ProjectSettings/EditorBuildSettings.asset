@@ -18,8 +18,8 @@ EditorBuildSettings:
     path: Assets/Scenes/Fase 1/C13.unity
     guid: 01f5dc3dc89e6ae47a618ffeaa1a104f
   - enabled: 1
-    path: Assets/Scenes/Fase 1/New Scene.unity
-    guid: ef4b9dc3e6bf5d34b8ad30f3e822f5fa
+    path: Assets/Scenes/Fase 1/C14.unity
+    guid: e6d0e5e58ae7fb5459b0460e9e139d3e
   m_configObjects:
     com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 2bcd2660ca9b64942af0de543d8d7100, type: 3}
   m_UseUCBPForAssetBundles: 0

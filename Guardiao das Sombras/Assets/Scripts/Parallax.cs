@@ -10,10 +10,10 @@ public class Parallax : MonoBehaviour
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
-        startposx = transform.localPosition.x;
-        startposy = transform.localPosition.y;
+        startposx = transform.position.x;
+        startposy = transform.position.y;
         lenght = GetComponent<SpriteRenderer>().bounds.size.x;
-        cam = GameObject.FindGameObjectWithTag("Main Camera");
+        cam = GameObject.FindGameObjectWithTag("MainCamera");
     }
 
     // Update is called once per frame
@@ -23,9 +23,11 @@ public class Parallax : MonoBehaviour
         float distx = (cam.transform.position.x * parallaxEffect);
         float disty = (cam.transform.position.y * parallaxEffect);
         
-        transform.localPosition = new Vector3(startposx + distx, startposy + disty, transform.localPosition.z);
+        transform.position = new Vector3(startposx + distx, startposy + disty, transform.position.z);
         
         if (temp > startposx + lenght) {startposx += lenght; Debug.Log("Teleportou1");}
         else if (temp < startposx - lenght) {startposx -= lenght; Debug.Log("Teleportou2");}
+
+        Debug.Log(parallaxEffect);
     }
 }
