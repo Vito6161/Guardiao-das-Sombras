@@ -525,6 +525,18 @@ PrefabInstance:
       propertyPath: m_Name
       value: Teleporte (1)
       objectReference: {fileID: 0}
+    - target: {fileID: 5702675138290122489, guid: 55a3d86d0e2ec6642b65e6dbef64e552, type: 3}
+      propertyPath: proximaCena
+      value: C14
+      objectReference: {fileID: 0}
+    - target: {fileID: 5702675138290122489, guid: 55a3d86d0e2ec6642b65e6dbef64e552, type: 3}
+      propertyPath: newPlayerPosition.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5702675138290122489, guid: 55a3d86d0e2ec6642b65e6dbef64e552, type: 3}
+      propertyPath: newPlayerPosition.y
+      value: -1
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
