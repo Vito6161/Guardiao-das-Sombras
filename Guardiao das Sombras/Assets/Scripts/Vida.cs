@@ -1,10 +1,11 @@
 using System.Collections;
 using Unity.VisualScripting;
 using UnityEngine;
+using UnityEngine.SceneManagement;
 
 public class Vida : MonoBehaviour
 {
-    [SerializeField] Transform respawn;
+    Transform respawn;
     [SerializeField] Animator anim;
 
     [Header("Vida")]
@@ -18,6 +19,16 @@ public class Vida : MonoBehaviour
         vida = vidaMaxima;
         rb = gameObject.GetComponent<Rigidbody2D>();
         sr = gameObject.GetComponent<SpriteRenderer>();
+    }
+
+    void OnEnable()
+    {
+        SceneManager.sceneLoaded += SetRespawn;
+    }
+
+    void OnDisable()
+    {
+        SceneManager.sceneLoaded -= SetRespawn;
     }
 
     public void setVida(int quantidade)
@@ -59,12 +70,17 @@ public class Vida : MonoBehaviour
 
     }
 
+    void SetRespawn(Scene scene, LoadSceneMode mode)
+    {
+        respawn = GameObject.Find("Respawn").GetComponent<Transform>();
+        
+    }
+
     IEnumerator Respawn()
     {
         yield return new WaitForSeconds(.25f);
-        
-        vida = vidaMaxima;
         gameObject.transform.position = respawn.position;
+        vida = vidaMaxima;
         //anim.Play("Clareando");
     }
 }

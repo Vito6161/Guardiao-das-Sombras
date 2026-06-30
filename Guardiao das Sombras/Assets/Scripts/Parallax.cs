@@ -27,7 +27,5 @@ public class Parallax : MonoBehaviour
         
         if (temp > startposx + lenght) {startposx += lenght; Debug.Log("Teleportou1");}
         else if (temp < startposx - lenght) {startposx -= lenght; Debug.Log("Teleportou2");}
-
-        Debug.Log(parallaxEffect);
     }
 }
