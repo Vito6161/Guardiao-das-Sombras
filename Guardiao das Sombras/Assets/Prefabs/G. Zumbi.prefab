@@ -138,6 +138,7 @@ GameObject:
   - component: {fileID: 8604220195488613012}
   - component: {fileID: 3012407903748707619}
   - component: {fileID: 1764770149845769056}
+  - component: {fileID: 839636769043951455}
   m_Layer: 7
   m_Name: Zumbi
   m_TagString: Untagged
@@ -254,7 +255,7 @@ BoxCollider2D:
   m_UsedByEffector: 0
   m_CompositeOperation: 0
   m_CompositeOrder: 0
-  m_Offset: {x: 0, y: 0}
+  m_Offset: {x: -0.015925407, y: 0}
   m_SpriteTilingProperty:
     border: {x: 0, y: 0, z: 0, w: 0}
     pivot: {x: 0.5, y: 0.5}
@@ -264,7 +265,7 @@ BoxCollider2D:
     drawMode: 0
     adaptiveTiling: 0
   m_AutoTiling: 0
-  m_Size: {x: 1.5714285, y: 2.942857}
+  m_Size: {x: 2.4526043, y: 2.942857}
   m_EdgeRadius: 0
 --- !u!114 &5666894729237425835
 MonoBehaviour:
@@ -278,7 +279,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 825d268fcd3bf244799416f6c79f3599, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  velocidade: 7
+  velocidade: 4.5
   patrulha1: {fileID: 7096717130964625371}
   patrulha2: {fileID: 6391695192372266395}
   voa: 0
@@ -295,7 +296,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: cdcabd27727b3d04aab2b51e29f0218c, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  respawn: {fileID: 0}
   anim: {fileID: 0}
   vida: 100
   vidaMaxima: 100
@@ -342,6 +342,28 @@ Rigidbody2D:
   m_SleepingMode: 1
   m_CollisionDetection: 0
   m_Constraints: 4
+--- !u!95 &839636769043951455
+Animator:
+  serializedVersion: 7
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5909442698235597051}
+  m_Enabled: 1
+  m_Avatar: {fileID: 0}
+  m_Controller: {fileID: 9100000, guid: 2e2ec54fc494d1849bc47998e4c3887d, type: 2}
+  m_CullingMode: 0
+  m_UpdateMode: 0
+  m_ApplyRootMotion: 0
+  m_LinearVelocityBlending: 0
+  m_StabilizeFeet: 0
+  m_AnimatePhysics: 0
+  m_WarningMessage: 
+  m_HasTransformHierarchy: 1
+  m_AllowConstantClipSamplingOptimization: 1
+  m_KeepAnimatorStateOnDisable: 0
+  m_WriteDefaultValuesOnDisable: 0
 --- !u!1 &6467791810971102233
 GameObject:
   m_ObjectHideFlags: 0

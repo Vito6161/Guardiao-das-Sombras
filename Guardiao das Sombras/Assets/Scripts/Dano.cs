@@ -77,9 +77,9 @@ public class Dano : MonoBehaviour
     
     IEnumerator FimAnim()
     {
-        yield return new WaitForSeconds(0.5f);
-        anim.SetBool("Atacando", false);
         Melee();
+        yield return new WaitForSeconds(0.36f);
+        anim.SetBool("Atacando", false);
 
     }
 
