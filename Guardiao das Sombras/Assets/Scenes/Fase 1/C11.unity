@@ -489,11 +489,11 @@ Camera:
     y: 0
     width: 1
     height: 1
-  near clip plane: 0.3
-  far clip plane: 1000
-  field of view: 60
+  near clip plane: 0.1
+  far clip plane: 5000
+  field of view: 40
   orthographic: 1
-  orthographic size: 8.26
+  orthographic size: 8.63
   m_Depth: 0
   m_CullingMask:
     serializedVersion: 2
@@ -518,7 +518,7 @@ Transform:
   m_GameObject: {fileID: 1160077773}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: -9, y: 1.982, z: -10}
+  m_LocalPosition: {x: -9, y: 2.112, z: -10}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -536,6 +536,7 @@ GameObject:
   - component: {fileID: 1400699683}
   - component: {fileID: 1400699682}
   - component: {fileID: 1400699684}
+  - component: {fileID: 1400699685}
   m_Layer: 0
   m_Name: CinemachineCamera
   m_TagString: Untagged
@@ -567,10 +568,10 @@ MonoBehaviour:
     LookAtTarget: {fileID: 0}
     CustomLookAtTarget: 0
   Lens:
-    FieldOfView: 60
-    OrthographicSize: 8.26
-    NearClipPlane: 0.3
-    FarClipPlane: 1000
+    FieldOfView: 40
+    OrthographicSize: 8.63
+    NearClipPlane: 0.1
+    FarClipPlane: 5000
     Dutch: 0
     ModeOverride: 0
     PhysicalProperties:
@@ -595,7 +596,7 @@ Transform:
   m_GameObject: {fileID: 1400699680}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: -9, y: 1.982, z: -10}
+  m_LocalPosition: {x: -9, y: -1.018, z: -10}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -615,11 +616,26 @@ MonoBehaviour:
   m_EditorClassIdentifier: Unity.Cinemachine::Unity.Cinemachine.CinemachineFollow
   TrackerSettings:
     BindingMode: 4
-    PositionDamping: {x: 0, y: 0, z: 0}
+    PositionDamping: {x: 1, y: 1, z: 1}
     AngularDampingMode: 0
     RotationDamping: {x: 1, y: 1, z: 1}
     QuaternionDamping: 1
-  FollowOffset: {x: 0, y: 3, z: -10}
+  FollowOffset: {x: 0, y: 0, z: -10}
+--- !u!114 &1400699685
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1400699680}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 44d70cc20219cd84593f67d248eafe36, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Unity.Cinemachine::Unity.Cinemachine.CinemachineCameraOffset
+  Offset: {x: 0, y: 3.13, z: 0}
+  ApplyAfter: 1
+  PreserveComposition: 0
 --- !u!1 &1411395064
 GameObject:
   m_ObjectHideFlags: 0
@@ -25691,33 +25707,46 @@ Tilemap:
       m_AllTileFlags: 1073741825
   m_AnimatedTiles: {}
   m_TileAssetArray:
-  - m_RefCount: 207
+  - serializedVersion: 2
+    m_RefCount: 207
     m_Data: {fileID: 11400000, guid: 2cdb6837206d88d49a0971abbacef7f7, type: 2}
-  - m_RefCount: 13
+  - serializedVersion: 2
+    m_RefCount: 13
     m_Data: {fileID: 11400000, guid: ccdd2843d489cee42a4a423d850d0209, type: 2}
-  - m_RefCount: 48
+  - serializedVersion: 2
+    m_RefCount: 48
     m_Data: {fileID: 11400000, guid: bbaa9a4bbba273f4dadc09e37fd60195, type: 2}
-  - m_RefCount: 1676
+  - serializedVersion: 2
+    m_RefCount: 1676
     m_Data: {fileID: 11400000, guid: d360e6262ee33674da3126e586f8d32a, type: 2}
-  - m_RefCount: 12
+  - serializedVersion: 2
+    m_RefCount: 12
     m_Data: {fileID: 11400000, guid: 86746f25e52c778469d549097ef42977, type: 2}
-  - m_RefCount: 524
+  - serializedVersion: 2
+    m_RefCount: 524
     m_Data: {fileID: 11400000, guid: cea1c705dc033b84586256f4042a013c, type: 2}
   m_TileSpriteArray:
-  - m_RefCount: 207
+  - serializedVersion: 2
+    m_RefCount: 207
     m_Data: {fileID: -1338509909266207090, guid: 4da97b4578679214781211e05c95bc43, type: 3}
-  - m_RefCount: 13
+  - serializedVersion: 2
+    m_RefCount: 13
     m_Data: {fileID: -1799838912, guid: 4da97b4578679214781211e05c95bc43, type: 3}
-  - m_RefCount: 48
+  - serializedVersion: 2
+    m_RefCount: 48
     m_Data: {fileID: -2140202891, guid: 4da97b4578679214781211e05c95bc43, type: 3}
-  - m_RefCount: 1676
+  - serializedVersion: 2
+    m_RefCount: 1676
     m_Data: {fileID: 995392121, guid: 4da97b4578679214781211e05c95bc43, type: 3}
-  - m_RefCount: 12
+  - serializedVersion: 2
+    m_RefCount: 12
     m_Data: {fileID: -2119300339, guid: a0f65b98bb550d04fa58741f3555a113, type: 3}
-  - m_RefCount: 524
+  - serializedVersion: 2
+    m_RefCount: 524
     m_Data: {fileID: 174605660, guid: a0f65b98bb550d04fa58741f3555a113, type: 3}
   m_TileMatrixArray:
-  - m_RefCount: 2330
+  - serializedVersion: 2
+    m_RefCount: 2330
     m_Data:
       e00: 1
       e01: 0
@@ -25735,7 +25764,8 @@ Tilemap:
       e31: 0
       e32: 0
       e33: 1
-  - m_RefCount: 6
+  - serializedVersion: 2
+    m_RefCount: 6
     m_Data:
       e00: 0
       e01: 1
@@ -25753,7 +25783,8 @@ Tilemap:
       e31: 0
       e32: 0
       e33: 1
-  - m_RefCount: 6
+  - serializedVersion: 2
+    m_RefCount: 6
     m_Data:
       e00: 0
       e01: -1
@@ -25771,7 +25802,8 @@ Tilemap:
       e31: 0
       e32: 0
       e33: 1
-  - m_RefCount: 138
+  - serializedVersion: 2
+    m_RefCount: 138
     m_Data:
       e00: -1
       e01: 0
@@ -25790,7 +25822,8 @@ Tilemap:
       e32: 0
       e33: 1
   m_TileColorArray:
-  - m_RefCount: 2480
+  - serializedVersion: 2
+    m_RefCount: 2480
     m_Data: {r: 1, g: 1, b: 1, a: 1}
   m_TileObjectToInstantiateArray: []
   m_AnimationFrameRate: 1
