@@ -3,14 +3,41 @@ using UnityEngine;
 
 public class MZGProjetil : MonoBehaviour
 {
-    private GameObject projetil;
-    private Rigidbody2D rb => projetil.GetComponent<Rigidbody2D>();
-    private Transform transform => projetil.GetComponent<Transform>();
+    private Rigidbody2D rb => gameObject.GetComponent<Rigidbody2D>();
     public int direction; 
+    public float force;
+    [SerializeField] private float delay;
+    private float count;
+
+
     
 
-    void FixedUpdate()
+    void Start()
     {
-        rb.AddForce(new Vector2(direction));
+        rb.linearVelocity = new Vector2(force * direction, 0);
+    }
+
+    void Update()
+    {
+        if(count <= delay)
+        {
+            count += Time.deltaTime;
+        }
+        else
+        {
+            Destroy(gameObject);
+        }
+    }
+
+    void OnCollisionEnter2D(Collider2D other)
+    {
+        if(other.gameObject.tag == "Player")
+        {
+            return;
+        }
+        else 
+        {
+            Destroy(gameObject);
+        }
     }
 }
