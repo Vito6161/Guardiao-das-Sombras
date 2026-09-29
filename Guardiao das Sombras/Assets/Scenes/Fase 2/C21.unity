@@ -85700,6 +85700,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: G. Zumbi
       objectReference: {fileID: 0}
+    - target: {fileID: 8734903428266260391, guid: d0452c92c2088d742af79faa65b46931, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -85941,6 +85945,71 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 2df4bdd14bc7eb7428d7dcb2bea68ac0, type: 3}
+--- !u!1001 &1169790877
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: 2511222847668776862, guid: 2c5a08cef615f2542b103230d077b96a, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 70.73531
+      objectReference: {fileID: 0}
+    - target: {fileID: 2511222847668776862, guid: 2c5a08cef615f2542b103230d077b96a, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: -12.54
+      objectReference: {fileID: 0}
+    - target: {fileID: 2511222847668776862, guid: 2c5a08cef615f2542b103230d077b96a, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0.037209984
+      objectReference: {fileID: 0}
+    - target: {fileID: 2511222847668776862, guid: 2c5a08cef615f2542b103230d077b96a, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 2511222847668776862, guid: 2c5a08cef615f2542b103230d077b96a, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2511222847668776862, guid: 2c5a08cef615f2542b103230d077b96a, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2511222847668776862, guid: 2c5a08cef615f2542b103230d077b96a, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2511222847668776862, guid: 2c5a08cef615f2542b103230d077b96a, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2511222847668776862, guid: 2c5a08cef615f2542b103230d077b96a, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2511222847668776862, guid: 2c5a08cef615f2542b103230d077b96a, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4208283509413700798, guid: 2c5a08cef615f2542b103230d077b96a, type: 3}
+      propertyPath: m_BodyType
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4208283509413700798, guid: 2c5a08cef615f2542b103230d077b96a, type: 3}
+      propertyPath: m_Simulated
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 6888357740138499289, guid: 2c5a08cef615f2542b103230d077b96a, type: 3}
+      propertyPath: m_Name
+      value: G. Mini Zumbi do Grito
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 2c5a08cef615f2542b103230d077b96a, type: 3}
 --- !u!1001 &1342729732
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -86298,3 +86367,4 @@ SceneRoots:
   - {fileID: 1444735128}
   - {fileID: 1342729732}
   - {fileID: 1043828061}
+  - {fileID: 1169790877}
