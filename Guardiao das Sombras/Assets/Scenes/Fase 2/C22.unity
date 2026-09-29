@@ -618,6 +618,14 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 1427175583880468362, guid: bc263d28723f0d44bb7a3585b7f2231b, type: 3}
+      propertyPath: m_SortingLayer
+      value: 4
+      objectReference: {fileID: 0}
+    - target: {fileID: 1427175583880468362, guid: bc263d28723f0d44bb7a3585b7f2231b, type: 3}
+      propertyPath: m_SortingLayerID
+      value: -1162814729
+      objectReference: {fileID: 0}
     - target: {fileID: 4303433168397348688, guid: bc263d28723f0d44bb7a3585b7f2231b, type: 3}
       propertyPath: m_CompositePaths.m_Paths.Array.size
       value: 2
@@ -207615,6 +207623,18 @@ PrefabInstance:
       propertyPath: m_Name
       value: Teleporte
       objectReference: {fileID: 0}
+    - target: {fileID: 5702675138290122489, guid: 55a3d86d0e2ec6642b65e6dbef64e552, type: 3}
+      propertyPath: proximaCena
+      value: C25
+      objectReference: {fileID: 0}
+    - target: {fileID: 5702675138290122489, guid: 55a3d86d0e2ec6642b65e6dbef64e552, type: 3}
+      propertyPath: newPlayerPosition.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5702675138290122489, guid: 55a3d86d0e2ec6642b65e6dbef64e552, type: 3}
+      propertyPath: newPlayerPosition.y
+      value: -2
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -207671,6 +207691,18 @@ PrefabInstance:
     - target: {fileID: 2718657986680271936, guid: 55a3d86d0e2ec6642b65e6dbef64e552, type: 3}
       propertyPath: m_Name
       value: Teleporte (1)
+      objectReference: {fileID: 0}
+    - target: {fileID: 5702675138290122489, guid: 55a3d86d0e2ec6642b65e6dbef64e552, type: 3}
+      propertyPath: proximaCena
+      value: C23
+      objectReference: {fileID: 0}
+    - target: {fileID: 5702675138290122489, guid: 55a3d86d0e2ec6642b65e6dbef64e552, type: 3}
+      propertyPath: newPlayerPosition.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5702675138290122489, guid: 55a3d86d0e2ec6642b65e6dbef64e552, type: 3}
+      propertyPath: newPlayerPosition.y
+      value: -2
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []

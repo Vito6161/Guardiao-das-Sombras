@@ -26,5 +26,8 @@ EditorBuildSettings:
   - enabled: 1
     path: Assets/Scenes/Fase 2/C22.unity
     guid: f1dede5217d787741ad385af8e7f12df
+  - enabled: 1
+    path: Assets/Scenes/Fase 2/C23.unity
+    guid: 475af1f9d28f5a848b5cd42e1768d4e8
   m_configObjects:
     com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 2bcd2660ca9b64942af0de543d8d7100, type: 3}
