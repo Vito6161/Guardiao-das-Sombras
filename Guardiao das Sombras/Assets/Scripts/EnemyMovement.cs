@@ -68,7 +68,7 @@ public class EnemyMovement : MonoBehaviour
             Virar(patrulha1.position.x);
 
             
-            if(transform.position == patrulha1.position)
+            if(transform.position.x == patrulha1.position.x)
             {
                 ponto1 = true;
                 return;
@@ -81,7 +81,7 @@ public class EnemyMovement : MonoBehaviour
 
             Virar(patrulha2.position.x);
 
-            if(transform.position == patrulha2.position)
+            if(transform.position.x == patrulha2.position.x)
             {
                 ponto1 = false;
                 return;

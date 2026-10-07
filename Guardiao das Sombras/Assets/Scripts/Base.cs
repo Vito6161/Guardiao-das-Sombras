@@ -13,7 +13,7 @@ public class Base : MonoBehaviour
 
 
     private bool isPerseguindo = false;
-    private GameObject player;
+    private GameObject player1;
 
 
     bool ponto1 = false;
@@ -28,7 +28,7 @@ public class Base : MonoBehaviour
     
     void Start()
     {
-        player = GameObject.FindGameObjectWithTag("Player");
+        player1 = GameObject.FindGameObjectWithTag("Player");
         dano = GetComponent<InimigoDano>();
 
     }
@@ -95,20 +95,20 @@ public class Base : MonoBehaviour
     {
         if(voa)
         {
-            Andar(transform.position, player.transform.position, velocidade * Time.deltaTime);
+            Andar(transform.position, player1.transform.position, velocidade * Time.deltaTime);
             
 
         }
         else if (!voa)
         {
-            Vector2 alvo = new Vector2(player.transform.position.x, transform.position.y);
+            Vector2 alvo = new Vector2(player1.transform.position.x, transform.position.y);
 
             Andar(transform.position, alvo, velocidade * Time.deltaTime);
             
         }
 
 
-        Virar(player.transform.position.x);
+        Virar(player1.transform.position.x);
 
     }
 

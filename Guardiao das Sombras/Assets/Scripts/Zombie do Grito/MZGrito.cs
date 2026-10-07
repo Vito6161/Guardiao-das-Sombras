@@ -4,7 +4,7 @@ public class MZGrito : MonoBehaviour
 {
     [SerializeField] private TriggerArea area;
     [SerializeField] private GameObject gritoPrefab;
-    private GameObject grito;
+    private GameObject grito, grito1;
     [SerializeField] private Transform posicaoGrito;
     [SerializeField] private float tempoAtaque;
     [SerializeField] private float tempoDelay;
@@ -16,6 +16,8 @@ public class MZGrito : MonoBehaviour
 
     public bool isAndando;
 
+    private Animator anim => gameObject.GetComponent<Animator>();
+
     void Start()
     {
         movement = GetComponent<MZGMovement>();
@@ -26,7 +28,14 @@ public class MZGrito : MonoBehaviour
     {
         if(area.naArea && contadorAtaque <=0 && !isAndando && contadorDelay >= tempoDelay)
         {
+            anim.SetBool("isAttack", true);
+
             grito = Instantiate(gritoPrefab, posicaoGrito.position, Quaternion.identity, transform);
+            grito.GetComponent<MZGProjetil>().direction = gameObject.transform.localScale.x;
+
+            grito1 = Instantiate(gritoPrefab, posicaoGrito.position, Quaternion.identity, transform);
+            grito1.GetComponent<MZGProjetil>().direction = gameObject.transform.localScale.x * -1;
+
             isAtacando = true;
             contadorDelay = 0;
         }
@@ -45,6 +54,7 @@ public class MZGrito : MonoBehaviour
         else if(contadorAtaque >= tempoAtaque && isAtacando)
         {
             Destroy(grito);
+            anim.SetBool("isAttack", false);
             movement.DefinirFuga();
         }
 

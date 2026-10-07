@@ -18,6 +18,8 @@ public class InimigoDano : MonoBehaviour
     public float paradinha = 0.5f;
     private float temp;
 
+    private Animator anim => gameObject.GetComponent<Animator>();
+
 
 
     private float delay = 1f;
@@ -36,6 +38,9 @@ public class InimigoDano : MonoBehaviour
     {
         if(other.gameObject.tag == "Player")
         {
+            try { anim.Play("Attack"); }
+            catch(Exception ex) { return; }
+
             CausarDano();
         }
     }
@@ -44,6 +49,9 @@ public class InimigoDano : MonoBehaviour
     {
         if(other.gameObject.tag == "Player" && isTrigger)
         {
+            try { anim.Play("Attack"); }
+            catch(Exception ex) { return; }
+
             CausarDano();
         }
     }
@@ -52,6 +60,9 @@ public class InimigoDano : MonoBehaviour
     {
         if(other.gameObject.tag == "Player" && isTrigger && contador == 0)
         {
+            try { anim.Play("Attack"); }
+            catch(Exception ex) { return; }
+            
             CausarDano();
         }
 

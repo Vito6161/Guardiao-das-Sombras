@@ -27,6 +27,8 @@ public class Dano : MonoBehaviour
     private float proximoAtaque;
     private float cooldown = 0.5f;
 
+    private float count;
+
     PlayerMovement move;
     void Start()
     {
@@ -39,11 +41,23 @@ public class Dano : MonoBehaviour
     {
 
 
-        if(Input.GetKeyDown(KeyCode.X) && Time.time >= proximoAtaque)
+        if((Input.GetKeyDown(KeyCode.X) || Input.GetMouseButtonDown(0)) && Time.time >= proximoAtaque)
         {
             proximoAtaque = Time.time + cooldown;
             anim.SetBool("Atacando", true);
-            StartCoroutine(FimAnim());
+            Melee();
+            //StartCoroutine(FimAnim());
+        }
+
+        if(anim.GetBool("Atacando"))
+        {
+            count += Time.deltaTime;
+        }
+
+        if(count >= 0.36f)
+        {
+            count = 0;
+            anim.SetBool("Atacando", false);
         }
 
     }

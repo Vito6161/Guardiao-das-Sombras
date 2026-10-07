@@ -294,6 +294,7 @@ GameObject:
   - component: {fileID: 4208283509413700798}
   - component: {fileID: 1908786012553117407}
   - component: {fileID: 7674198894490856390}
+  - component: {fileID: 3305406350920616494}
   m_Layer: 7
   m_Name: Mini Zumbi do Grito
   m_TagString: Untagged
@@ -324,7 +325,7 @@ Transform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!212 &8366313948815060315
 SpriteRenderer:
-  serializedVersion: 2
+  serializedVersion: 3
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
@@ -371,7 +372,7 @@ SpriteRenderer:
   m_SortingLayer: 5
   m_SortingOrder: 0
   m_MaskInteraction: 0
-  m_Sprite: {fileID: -8107782107110951850, guid: 3ae87b353817d6845a34af1a1ada979a, type: 3}
+  m_Sprite: {fileID: -1164483539795058645, guid: 9a679df00edbac840ac296a97ef095dd, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 1
   m_FlipY: 0
@@ -381,6 +382,7 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
+  m_BlendShapeWeights: []
 --- !u!61 &6801967359420919397
 BoxCollider2D:
   m_ObjectHideFlags: 0
@@ -419,7 +421,7 @@ BoxCollider2D:
   m_SpriteTilingProperty:
     border: {x: 0, y: 0, z: 0, w: 0}
     pivot: {x: 0.5, y: 0.5}
-    oldSize: {x: 0.8909091, y: 1.4909091}
+    oldSize: {x: 1, y: 1.66}
     newSize: {x: 1, y: 1}
     adaptiveTilingThreshold: 0.5
     drawMode: 0
@@ -439,7 +441,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: cdcabd27727b3d04aab2b51e29f0218c, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  respawn: {fileID: 0}
   anim: {fileID: 0}
   vida: 70
   vidaMaxima: 70
@@ -467,7 +468,7 @@ Rigidbody2D:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 7406066817637763277}
-  m_BodyType: 2
+  m_BodyType: 0
   m_Simulated: 1
   m_UseFullKinematicContacts: 0
   m_UseAutoMass: 0
@@ -499,7 +500,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   area: {fileID: 8855381648006641200}
-  gritoPrefab: {fileID: 4735673784473371664, guid: ed6dc618d7a59064a92036cf4373b2a2, type: 3}
+  gritoPrefab: {fileID: 2044983598842605491, guid: efc8010094b9b624d9a6d2514e7210e1, type: 3}
   posicaoGrito: {fileID: 8713961828862566542}
   tempoAtaque: 1.5
   tempoDelay: 0.5
@@ -526,6 +527,28 @@ MonoBehaviour:
   areFuga: {fileID: 4744257932781006733}
   fuga1: {fileID: 3585179229112333797}
   fuga2: {fileID: 6902285220518782871}
+--- !u!95 &3305406350920616494
+Animator:
+  serializedVersion: 7
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7406066817637763277}
+  m_Enabled: 1
+  m_Avatar: {fileID: 0}
+  m_Controller: {fileID: 9100000, guid: be20c17594fa14f41a6bf726528da6b8, type: 2}
+  m_CullingMode: 0
+  m_UpdateMode: 0
+  m_ApplyRootMotion: 0
+  m_LinearVelocityBlending: 0
+  m_StabilizeFeet: 0
+  m_AnimatePhysics: 0
+  m_WarningMessage: 
+  m_HasTransformHierarchy: 1
+  m_AllowConstantClipSamplingOptimization: 1
+  m_KeepAnimatorStateOnDisable: 0
+  m_WriteDefaultValuesOnDisable: 0
 --- !u!1 &7425360203189873641
 GameObject:
   m_ObjectHideFlags: 0

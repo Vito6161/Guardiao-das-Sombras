@@ -4,13 +4,13 @@ using UnityEngine;
 public class MZGProjetil : MonoBehaviour
 {
     private Rigidbody2D rb => gameObject.GetComponent<Rigidbody2D>();
-    public int direction; 
+    public float direction;
     public float force;
     [SerializeField] private float delay;
+    [SerializeField] private int dano;
+    private Vida vida => GameObject.Find("Player").GetComponent<Vida>();
     private float count;
 
-
-    
 
     void Start()
     {
@@ -33,11 +33,13 @@ public class MZGProjetil : MonoBehaviour
     {
         if(other.gameObject.tag == "Player")
         {
-            return;
-        }
-        else 
-        {
+            other.gameObject.GetComponent<Vida>().setVida(dano);
             Destroy(gameObject);
         }
+        else if(other.gameObject.layer == LayerMask.NameToLayer("inimigos"))
+        {
+            return;
+        }
+        
     }
 }
