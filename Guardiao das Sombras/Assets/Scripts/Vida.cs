@@ -6,7 +6,7 @@ using UnityEngine.SceneManagement;
 public class Vida : MonoBehaviour
 {
     Transform respawn;
-    [SerializeField] Animator anim;
+    Animator anim => gameObject.GetComponent<Animator>();
 
     [Header("Vida")]
     [SerializeField] public int vida;
@@ -61,14 +61,25 @@ public class Vida : MonoBehaviour
 
     public void Morte()
     {
+        anim.SetBool("isDead", true);
+    }
+
+    public void DestroyObject()
+    {
         if(gameObject.CompareTag("Player"))
         {
-            anim.Play("Escurecendo");
-            StartCoroutine(Respawn());
+            //StartCoroutine(Respawn());
+            gameObject.transform.position = respawn.position;
+            vida = vidaMaxima;
+            anim.SetBool("isDead", false);
         }
-        else Destroy(gameObject);
-
+        else 
+        {
+            Destroy(gameObject);
+        }
     }
+
+    
 
     void SetRespawn(Scene scene, LoadSceneMode mode)
     {
@@ -81,6 +92,7 @@ public class Vida : MonoBehaviour
         yield return new WaitForSeconds(.25f);
         gameObject.transform.position = respawn.position;
         vida = vidaMaxima;
+        anim.SetBool("isDead", false);
         //anim.Play("Clareando");
     }
 }

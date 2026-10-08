@@ -22,9 +22,9 @@ AnimationClip:
     curve:
     - time: 0
       value: {fileID: 29720060690948419, guid: 7a8cefb688ce59a44bef25b8eda2db7e, type: 3}
-    - time: 0.083333336
-      value: {fileID: 5829026974700425688, guid: 7a8cefb688ce59a44bef25b8eda2db7e, type: 3}
     - time: 0.16666667
+      value: {fileID: 5829026974700425688, guid: 7a8cefb688ce59a44bef25b8eda2db7e, type: 3}
+    - time: 0.33333334
       value: {fileID: 9023604323980458327, guid: 7a8cefb688ce59a44bef25b8eda2db7e, type: 3}
     attribute: m_Sprite
     path: 
@@ -57,7 +57,7 @@ AnimationClip:
     m_AdditiveReferencePoseClip: {fileID: 0}
     m_AdditiveReferencePoseTime: 0
     m_StartTime: 0
-    m_StopTime: 0.25
+    m_StopTime: 0.5833333
     m_OrientationOffsetY: 0
     m_Level: 0
     m_CycleOffset: 0
@@ -76,4 +76,11 @@ AnimationClip:
   m_EulerEditorCurves: []
   m_HasGenericRootTransform: 0
   m_HasMotionFloatCurves: 0
-  m_Events: []
+  m_Events:
+  - time: 0.5833333
+    functionName: DestroyObject
+    data: 
+    objectReferenceParameter: {fileID: 0}
+    floatParameter: 0
+    intParameter: 0
+    messageOptions: 0
