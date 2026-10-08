@@ -15,6 +15,8 @@ public class MZGProjetil : MonoBehaviour
     void Start()
     {
         rb.linearVelocity = new Vector2(force * direction, 0);
+
+        Debug.Log("projetil spawnado");
     }
 
     void Update()

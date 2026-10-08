@@ -680,26 +680,10 @@ PrefabInstance:
       propertyPath: cam
       value: 
       objectReference: {fileID: 1160077773}
-    - target: {fileID: 295878283074097144, guid: 5f223c2c3f592a946a28158e551facb4, type: 3}
-      propertyPath: parallaxEffect
-      value: 0.5
-      objectReference: {fileID: 0}
-    - target: {fileID: 3645257666795745588, guid: 5f223c2c3f592a946a28158e551facb4, type: 3}
-      propertyPath: m_LocalScale.y
-      value: 1.1963097
-      objectReference: {fileID: 0}
-    - target: {fileID: 3645257666795745588, guid: 5f223c2c3f592a946a28158e551facb4, type: 3}
-      propertyPath: m_LocalPosition.y
-      value: 3.6083
-      objectReference: {fileID: 0}
     - target: {fileID: 5478107254693496227, guid: 5f223c2c3f592a946a28158e551facb4, type: 3}
       propertyPath: cam
       value: 
       objectReference: {fileID: 1160077773}
-    - target: {fileID: 5478107254693496227, guid: 5f223c2c3f592a946a28158e551facb4, type: 3}
-      propertyPath: parallaxEffect
-      value: 1
-      objectReference: {fileID: 0}
     - target: {fileID: 7089498820184091010, guid: 5f223c2c3f592a946a28158e551facb4, type: 3}
       propertyPath: m_Name
       value: Parallax
@@ -708,10 +692,6 @@ PrefabInstance:
       propertyPath: cam
       value: 
       objectReference: {fileID: 1160077773}
-    - target: {fileID: 8931852250810601223, guid: 5f223c2c3f592a946a28158e551facb4, type: 3}
-      propertyPath: parallaxEffect
-      value: 0.65
-      objectReference: {fileID: 0}
     - target: {fileID: 9071253008242287770, guid: 5f223c2c3f592a946a28158e551facb4, type: 3}
       propertyPath: m_LocalPosition.x
       value: 0
