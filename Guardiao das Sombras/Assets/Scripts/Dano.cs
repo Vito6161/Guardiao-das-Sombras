@@ -70,8 +70,27 @@ public class Dano : MonoBehaviour
     
         foreach (Collider2D i in inimigos)
         {
-            Vida x = i.GetComponent<Vida>();
-            x.setVida(dano);
+            try
+            {
+                Vida x = i.GetComponent<Vida>();
+                x.setVida(dano);
+            }
+            catch(NullReferenceException e)
+            {
+                Debug.Log($"objeto {i.gameObject.name} não tem o script Vida");
+            }
+
+            try
+            {
+                Debug.Log("Tem o script");
+                Cristal y = i.GetComponent<Cristal>();
+                y.GotHit();
+            }
+            catch(NullReferenceException e)
+            {
+                Debug.Log($"objeto {i.gameObject.name} não tem o script Cristal");
+            }
+
             
             paradinha = temp;
             isAtacando = true;

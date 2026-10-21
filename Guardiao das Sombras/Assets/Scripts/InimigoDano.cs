@@ -39,7 +39,7 @@ public class InimigoDano : MonoBehaviour
         if(other.gameObject.tag == "Player")
         {
             try { anim.Play("Attack"); }
-            catch(Exception ex) { return; }
+            catch(Exception ex) { Debug.Log("Animação de ataque não encontrada"); }
 
             CausarDano();
         }
@@ -50,7 +50,7 @@ public class InimigoDano : MonoBehaviour
         if(other.gameObject.tag == "Player" && isTrigger)
         {
             try { anim.Play("Attack"); }
-            catch(Exception ex) { return; }
+            catch(Exception ex) { Debug.Log("Animação de ataque não encontrada"); }
 
             CausarDano();
         }
@@ -61,7 +61,7 @@ public class InimigoDano : MonoBehaviour
         if(other.gameObject.tag == "Player" && isTrigger && contador == 0)
         {
             try { anim.Play("Attack"); }
-            catch(Exception ex) { return; }
+            catch(Exception ex) { Debug.Log("Animação de ataque não encontrada"); }
             
             CausarDano();
         }

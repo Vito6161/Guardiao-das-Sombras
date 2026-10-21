@@ -2,6 +2,7 @@ using System.Collections;
 using Unity.VisualScripting;
 using UnityEngine;
 using UnityEngine.SceneManagement;
+using System;
 
 public class Vida : MonoBehaviour
 {
@@ -83,7 +84,14 @@ public class Vida : MonoBehaviour
 
     void SetRespawn(Scene scene, LoadSceneMode mode)
     {
-        respawn = GameObject.Find("Respawn").GetComponent<Transform>();
+        try
+        {
+            respawn = GameObject.Find("Respawn").GetComponent<Transform>();
+        }
+        catch(NullReferenceException e)
+        {
+            Debug.Log("Respawn não foi encontrado");
+        }
         
     }
 
