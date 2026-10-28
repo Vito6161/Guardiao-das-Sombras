@@ -11,7 +11,7 @@ GameObject:
   - component: {fileID: 2783684811458214908}
   - component: {fileID: 2884720452003632686}
   m_Layer: 0
-  m_Name: New Tile Palette
+  m_Name: Caverna
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
