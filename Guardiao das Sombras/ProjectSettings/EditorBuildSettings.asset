@@ -38,5 +38,20 @@ EditorBuildSettings:
   - enabled: 1
     path: Assets/Scenes/Fase 2/C26.unity
     guid: c7a9b6a70a04680419e7a01c4bdfaab3
+  - enabled: 1
+    path: Assets/Scenes/Fase 3/C31.unity
+    guid: 05c21b30f9b0c3841b91a92a0036f6e1
+  - enabled: 1
+    path: Assets/Scenes/Fase 3/C32.unity
+    guid: 7a419a298ffe5d948bdd046b267b57af
+  - enabled: 1
+    path: Assets/Scenes/Fase 3/C33.unity
+    guid: 06f44e43fa10f6640add38e27486d5f7
+  - enabled: 1
+    path: Assets/Scenes/Fase 3/C34.unity
+    guid: 03e7dcb159228a3449c2eafc4f0c1adc
+  - enabled: 1
+    path: Assets/Scenes/Fase 3/C35.unity
+    guid: f23b9b4f6e2c1a14e99a512df752d9fa
   m_configObjects:
     com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 2bcd2660ca9b64942af0de543d8d7100, type: 3}
