@@ -285,9 +285,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: cdcabd27727b3d04aab2b51e29f0218c, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Vida
-  anim: {fileID: 6474634022094237415}
-  vida: 100
-  vidaMaxima: 100
+  vida: 6
+  vidaMaxima: 6
 --- !u!1 &8199042791962159331
 GameObject:
   m_ObjectHideFlags: 0

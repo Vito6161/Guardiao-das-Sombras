@@ -1,10 +1,16 @@
 using UnityEngine;
+using UnityEngine.SceneManagement;
 
 public class GameManager : MonoBehaviour
 {
     public static GameManager instance;
 
     [SerializeField] private GameObject[] persistentData;
+
+    void Start()
+    {
+        SceneManager.LoadScene("UI", LoadSceneMode.Additive);
+    }
 
     void Awake()
     {

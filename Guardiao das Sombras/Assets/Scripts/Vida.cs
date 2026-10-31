@@ -14,22 +14,29 @@ public class Vida : MonoBehaviour
     [SerializeField] public int vidaMaxima;
     private Rigidbody2D rb;
     private SpriteRenderer sr;
-
+    private Animator vidaAnim => GameObject.FindWithTag("BarraDeVida").GetComponent<Animator>();
     void Start()
     {
         vida = vidaMaxima;
         rb = gameObject.GetComponent<Rigidbody2D>();
         sr = gameObject.GetComponent<SpriteRenderer>();
+
+        if(gameObject.CompareTag("Player")) 
+        {
+            //vidaAnim = GameObject.FindWithTag("BarraDeVida").GetComponent<Animator>();
+        }
     }
 
     void OnEnable()
     {
         SceneManager.sceneLoaded += SetRespawn;
+        SceneManager.sceneLoaded += AtualizarBarra;
     }
 
     void OnDisable()
     {
         SceneManager.sceneLoaded -= SetRespawn;
+        SceneManager.sceneLoaded -= AtualizarBarra;
     }
 
     public void setVida(int quantidade)
@@ -37,6 +44,8 @@ public class Vida : MonoBehaviour
         vida -= quantidade;
 
         sr.color = Color.red;
+
+        AtualizarBarra();
 
         if(vida > vidaMaxima)
         {
@@ -51,6 +60,24 @@ public class Vida : MonoBehaviour
         StartCoroutine(MudarCor());
 
         //Debug.Log($"{gameObject} recebeu {quantidade} de dano");
+    }
+
+
+    public void AtualizarBarra(Scene scene, LoadSceneMode mode)
+    {
+        StartCoroutine(DelayBarra());
+    }
+
+    IEnumerator DelayBarra()
+    {
+        yield return new WaitForSeconds(0.3f);
+        vidaAnim.SetFloat("Vida", vida);
+        Debug.Log("ATUALIZOU A VIDA");
+    }
+
+    public void AtualizarBarra()
+    {
+        vidaAnim.SetFloat("Vida", vida);
     }
 
     IEnumerator MudarCor()
@@ -101,6 +128,7 @@ public class Vida : MonoBehaviour
         gameObject.transform.position = respawn.position;
         vida = vidaMaxima;
         anim.SetBool("isDead", false);
+        AtualizarBarra();
         //anim.Play("Clareando");
     }
 }

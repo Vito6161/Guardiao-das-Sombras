@@ -188,7 +188,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: b3b01a390d01f394daa232c0835471c2, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  dano: 10
+  dano: 1
   isTrigger: 0
   isAtacando: 0
   paradinha: 0.35
