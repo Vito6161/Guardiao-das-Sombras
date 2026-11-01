@@ -30,10 +30,10 @@ public class MZGrito : MonoBehaviour
         {
             anim.SetBool("isAttack", true);
 
-            grito = Instantiate(gritoPrefab, posicaoGrito.position, Quaternion.identity, transform);
+            grito = Instantiate(gritoPrefab, posicaoGrito.position, Quaternion.identity);
             grito.GetComponent<MZGProjetil>().direction = gameObject.transform.localScale.x;
 
-            grito1 = Instantiate(gritoPrefab, posicaoGrito.position, Quaternion.identity, transform);
+            grito1 = Instantiate(gritoPrefab, posicaoGrito.position, Quaternion.identity);
             grito1.GetComponent<MZGProjetil>().direction = gameObject.transform.localScale.x * -1;
 
             isAtacando = true;

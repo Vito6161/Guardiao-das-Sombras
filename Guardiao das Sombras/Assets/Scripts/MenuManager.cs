@@ -8,7 +8,7 @@ public class MenuManager : MonoBehaviour
 
     public void OnButtonClicked()
     {
-        if(isStart) SceneManager.LoadScene("C11");
+        if(isStart) SceneManager.LoadScene("Cutscene");
         else Application.Quit();
     }
 }

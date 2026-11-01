@@ -93,10 +93,7 @@ public class Vida : MonoBehaviour
     {
         if(gameObject.CompareTag("Player"))
         {
-            //StartCoroutine(Respawn());
-            gameObject.transform.position = respawn.position;
-            vida = vidaMaxima;
-            anim.SetBool("isDead", false);
+            StartCoroutine(Respawn());
         }
         else 
         {
@@ -125,8 +122,8 @@ public class Vida : MonoBehaviour
         gameObject.transform.position = respawn.position;
         vida = vidaMaxima;
         anim.SetBool("isDead", false);
-        vidaAnim.SetFloat("Vida", 6);
-        Debug.Log(vidaAnim.GetFloat("Vida"));
+        vidaAnim.SetFloat("Vida", vida);
+        Debug.Log("coroutine respawn ativada");
 
     
         //anim.Play("Clareando");

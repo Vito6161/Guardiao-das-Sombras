@@ -109,8 +109,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::MZGProjetil
   direction: 1
   force: 15
-  delay: 3
-  dano: 5
+  delay: 2
+  dano: 1
 --- !u!50 &494395698448218377
 Rigidbody2D:
   serializedVersion: 5
