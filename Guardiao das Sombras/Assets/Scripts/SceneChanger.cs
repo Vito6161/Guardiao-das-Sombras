@@ -24,10 +24,18 @@ public class SceneChanger : MonoBehaviour
     
     IEnumerator Delay()
     {
+        if(SceneManager.GetActiveScene().name.StartsWith("C2") && proximaCena.StartsWith("C3"))
+        {
+            MusicManager manager = GameObject.Find("AudioManager").GetComponent<MusicManager>();
+            manager.TrocarParaFase2();
+        }
+
         yield return new WaitForSeconds(atraso);
         player.position = newPlayerPosition;
         SceneManager.LoadScene(proximaCena);
         SceneManager.LoadScene("UI", LoadSceneMode.Additive);
+
+
         SceneChangerOM.Teleport();
 
     }
