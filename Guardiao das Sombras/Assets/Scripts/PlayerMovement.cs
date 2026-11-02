@@ -53,15 +53,9 @@ public class PlayerMovement : MonoBehaviour
     
     void Update()
     {
-        movement = Input.GetAxisRaw("Horizontal");
+        movement = Input.GetAxisRaw("Horizontal"); // Verifica a direção para andar
 
         if(Input.GetKeyDown(KeyCode.Space) && Groundcheck()) Pulo(); // verifica o pulo
-
-        /*
-        if(Groundcheck()) pulou = false; // desativa a animação de pulo
-
-        if(pulou) anim.SetBool("Pulando", true);
-        else anim.SetBool("Pulando", false); //ativa e desativa a anim de pulo*/
 
     }
 

@@ -5,11 +5,12 @@ public class GameManager : MonoBehaviour
 {
     public static GameManager instance;
 
-    [SerializeField] private GameObject[] persistentData;
+    [SerializeField] public GameObject[] persistentData;
 
     void Start()
     {
         SceneManager.LoadScene("UI", LoadSceneMode.Additive);
+        Debug.Log("EXECUTANDO GAMEMANAGER");
     }
 
     void Awake()

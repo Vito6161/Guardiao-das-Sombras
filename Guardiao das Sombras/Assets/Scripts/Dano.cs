@@ -39,14 +39,11 @@ public class Dano : MonoBehaviour
 
     void Update()
     {
-
-
         if((Input.GetKeyDown(KeyCode.X) || Input.GetMouseButtonDown(0)) && Time.time >= proximoAtaque)
         {
             proximoAtaque = Time.time + cooldown;
             anim.SetBool("Atacando", true);
             Melee();
-            //StartCoroutine(FimAnim());
         }
 
         if(anim.GetBool("Atacando"))
@@ -59,12 +56,10 @@ public class Dano : MonoBehaviour
             count = 0;
             anim.SetBool("Atacando", false);
         }
-
     }
     
-    void Melee() //ataque melee do player
+    void Melee()
     {
-        //Debug.Log("ataque melee");
 
         Collider2D[] inimigos = Physics2D.OverlapCircleAll(meleeCheck.position, tamanhoDetector, layerInimigos);
     

@@ -17,6 +17,8 @@ public class TextFadeSequence : MonoBehaviour
     {
         StartCoroutine(ChangeSceneText());
         StartCoroutine(PlayTextSequence());
+
+        Debug.Log("EXECUTANDO TEXTS");
     }
 
     IEnumerator ChangeSceneText()
@@ -45,6 +47,7 @@ public class TextFadeSequence : MonoBehaviour
         // Percorre todos os textos da array
         foreach (TextMeshProUGUI text in texts)
         {
+            //Debug.Log("Texto");
             // Fade In
             yield return StartCoroutine(Fade(text, 0f, 1f));
 

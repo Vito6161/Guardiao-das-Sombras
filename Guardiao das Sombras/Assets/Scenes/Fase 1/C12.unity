@@ -1267,6 +1267,7 @@ Canvas:
   m_OverridePixelPerfect: 0
   m_SortingBucketNormalizedSize: 0
   m_VertexColorAlwaysGammaSpace: 0
+  m_UseReflectionProbes: 0
   m_AdditionalShaderChannelsFlag: 0
   m_UpdateRectTransformForStandalone: 0
   m_SortingLayerID: 0
@@ -1441,7 +1442,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   m_Material: {fileID: 0}
   m_Color: {r: 0, g: 0, b: 0, a: 0}
-  m_RaycastTarget: 1
+  m_RaycastTarget: 0
   m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
   m_Maskable: 1
   m_OnCullStateChanged:
@@ -33691,45 +33692,64 @@ Tilemap:
       m_AllTileFlags: 1073741825
   m_AnimatedTiles: {}
   m_TileAssetArray:
-  - m_RefCount: 128
+  - serializedVersion: 2
+    m_RefCount: 128
     m_Data: {fileID: 11400000, guid: 2cdb6837206d88d49a0971abbacef7f7, type: 2}
-  - m_RefCount: 1
+  - serializedVersion: 2
+    m_RefCount: 1
     m_Data: {fileID: 11400000, guid: ccdd2843d489cee42a4a423d850d0209, type: 2}
-  - m_RefCount: 23
+  - serializedVersion: 2
+    m_RefCount: 23
     m_Data: {fileID: 11400000, guid: bbaa9a4bbba273f4dadc09e37fd60195, type: 2}
-  - m_RefCount: 744
+  - serializedVersion: 2
+    m_RefCount: 744
     m_Data: {fileID: 11400000, guid: d360e6262ee33674da3126e586f8d32a, type: 2}
-  - m_RefCount: 13
+  - serializedVersion: 2
+    m_RefCount: 13
     m_Data: {fileID: 11400000, guid: 86746f25e52c778469d549097ef42977, type: 2}
-  - m_RefCount: 15
+  - serializedVersion: 2
+    m_RefCount: 15
     m_Data: {fileID: 11400000, guid: fcab11a8e0845d04eb08eaac1f2c7dba, type: 2}
-  - m_RefCount: 66
+  - serializedVersion: 2
+    m_RefCount: 66
     m_Data: {fileID: 11400000, guid: e226c61dadbaebb42896ad2f5d562671, type: 2}
-  - m_RefCount: 152
+  - serializedVersion: 2
+    m_RefCount: 152
     m_Data: {fileID: 11400000, guid: 49b075b211c66044d85085106a394dac, type: 2}
-  - m_RefCount: 1996
+  - serializedVersion: 2
+    m_RefCount: 1996
     m_Data: {fileID: 11400000, guid: cea1c705dc033b84586256f4042a013c, type: 2}
   m_TileSpriteArray:
-  - m_RefCount: 128
+  - serializedVersion: 2
+    m_RefCount: 128
     m_Data: {fileID: -1338509909266207090, guid: 4da97b4578679214781211e05c95bc43, type: 3}
-  - m_RefCount: 1
+  - serializedVersion: 2
+    m_RefCount: 1
     m_Data: {fileID: -1799838912, guid: 4da97b4578679214781211e05c95bc43, type: 3}
-  - m_RefCount: 23
+  - serializedVersion: 2
+    m_RefCount: 23
     m_Data: {fileID: -2140202891, guid: 4da97b4578679214781211e05c95bc43, type: 3}
-  - m_RefCount: 744
+  - serializedVersion: 2
+    m_RefCount: 744
     m_Data: {fileID: 995392121, guid: 4da97b4578679214781211e05c95bc43, type: 3}
-  - m_RefCount: 13
+  - serializedVersion: 2
+    m_RefCount: 13
     m_Data: {fileID: -2119300339, guid: a0f65b98bb550d04fa58741f3555a113, type: 3}
-  - m_RefCount: 15
+  - serializedVersion: 2
+    m_RefCount: 15
     m_Data: {fileID: 588152094, guid: a0f65b98bb550d04fa58741f3555a113, type: 3}
-  - m_RefCount: 66
+  - serializedVersion: 2
+    m_RefCount: 66
     m_Data: {fileID: 557950911, guid: a0f65b98bb550d04fa58741f3555a113, type: 3}
-  - m_RefCount: 152
+  - serializedVersion: 2
+    m_RefCount: 152
     m_Data: {fileID: -1652651717668948540, guid: a0f65b98bb550d04fa58741f3555a113, type: 3}
-  - m_RefCount: 1996
+  - serializedVersion: 2
+    m_RefCount: 1996
     m_Data: {fileID: 174605660, guid: a0f65b98bb550d04fa58741f3555a113, type: 3}
   m_TileMatrixArray:
-  - m_RefCount: 2936
+  - serializedVersion: 2
+    m_RefCount: 2936
     m_Data:
       e00: 1
       e01: 0
@@ -33747,7 +33767,8 @@ Tilemap:
       e31: 0
       e32: 0
       e33: 1
-  - m_RefCount: 3
+  - serializedVersion: 2
+    m_RefCount: 3
     m_Data:
       e00: 0
       e01: 1
@@ -33765,7 +33786,8 @@ Tilemap:
       e31: 0
       e32: 0
       e33: 1
-  - m_RefCount: 189
+  - serializedVersion: 2
+    m_RefCount: 189
     m_Data:
       e00: -1
       e01: 0
@@ -33783,7 +33805,8 @@ Tilemap:
       e31: 0
       e32: 0
       e33: 1
-  - m_RefCount: 10
+  - serializedVersion: 2
+    m_RefCount: 10
     m_Data:
       e00: 0
       e01: -1
@@ -33802,7 +33825,8 @@ Tilemap:
       e32: 0
       e33: 1
   m_TileColorArray:
-  - m_RefCount: 3138
+  - serializedVersion: 2
+    m_RefCount: 3138
     m_Data: {r: 1, g: 1, b: 1, a: 1}
   m_TileObjectToInstantiateArray: []
   m_AnimationFrameRate: 1
