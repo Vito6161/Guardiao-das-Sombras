@@ -6,7 +6,10 @@ public class UIManager : MonoBehaviour
 {
     [SerializeField] private GameObject pauseMenu, painel1, painel2;
     [SerializeField] private Sprite botaoLigado, botaoDesligado;
-    public bool isPaused, isAudioOn;
+    public bool isPaused, isAudioOn = true;
+    private AudioSource[] audioSources;
+
+    [SerializeField] private Image botaoAudio;
 
     void Start()
     {
@@ -15,6 +18,11 @@ public class UIManager : MonoBehaviour
         painel2.SetActive(false);
         isPaused = false;
         isAudioOn = true;
+
+        GameObject audioManager = GameObject.Find("AudioManager");
+
+        audioSources = audioManager.GetComponentsInChildren<AudioSource>();
+
     }
 
     void Update()
@@ -67,20 +75,22 @@ public class UIManager : MonoBehaviour
         //Debug.Log("DesativarConfig");
     }
 
-    public void SetAudio()
+     public void SetAudio()
     {
-        if(isAudioOn)
+        isAudioOn = !isAudioOn;
+
+        foreach (AudioSource audio in audioSources)
         {
-            isAudioOn = false;
-           // Debug.Log("Audio desligado");
-            gameObject.GetComponent<Image>().sprite = botaoLigado;
+            audio.mute = !isAudioOn;
+        }
+
+        if (isAudioOn)
+        {
+            botaoAudio.sprite = botaoLigado;
         }
         else
         {
-            isAudioOn = true;
-            //Debug.Log("Audio ligado");
-            gameObject.GetComponent<Image>().sprite = botaoDesligado;
-
+            botaoAudio.sprite = botaoDesligado;
         }
     }
 
