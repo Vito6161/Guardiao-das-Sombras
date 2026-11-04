@@ -15,7 +15,7 @@ TagManager:
   - UI
   - "Ch\xE3o"
   - inimigos
-  - 
+  - mensagens
   - 
   - 
   - 
@@ -57,6 +57,9 @@ TagManager:
     locked: 0
   - name: 5 Player
     uniqueID: 436137345
+    locked: 0
+  - name: 6 Mensagens
+    uniqueID: 2436247773
     locked: 0
   m_RenderingLayers:
   - Default

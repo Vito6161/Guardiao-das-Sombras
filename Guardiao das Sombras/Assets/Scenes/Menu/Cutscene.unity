@@ -159,8 +159,8 @@ MonoBehaviour:
       m_Calls: []
   m_text: Aperte E para pular
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 8588b410ce388614e84d8716672fa10e, type: 2}
-  m_sharedMaterial: {fileID: -3039116685416017505, guid: 8588b410ce388614e84d8716672fa10e, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: 212e5e01bba307d4c90aa9a97986e1d5, type: 2}
+  m_sharedMaterial: {fileID: 3283131435440539505, guid: 212e5e01bba307d4c90aa9a97986e1d5, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -184,8 +184,8 @@ MonoBehaviour:
   m_faceColor:
     serializedVersion: 2
     rgba: 4294967295
-  m_fontSize: 20
-  m_fontSizeBase: 20
+  m_fontSize: 22
+  m_fontSizeBase: 22
   m_fontWeight: 400
   m_enableAutoSizing: 0
   m_fontSizeMin: 18
@@ -450,8 +450,8 @@ MonoBehaviour:
   m_text: "Sem ter a chance de provar sua inoc\xEAncia, Lior foi condenado a enfrentar
     seu destino nas profundezas daquela caverna."
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 8588b410ce388614e84d8716672fa10e, type: 2}
-  m_sharedMaterial: {fileID: -3039116685416017505, guid: 8588b410ce388614e84d8716672fa10e, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: 212e5e01bba307d4c90aa9a97986e1d5, type: 2}
+  m_sharedMaterial: {fileID: 3283131435440539505, guid: 212e5e01bba307d4c90aa9a97986e1d5, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -475,8 +475,8 @@ MonoBehaviour:
   m_faceColor:
     serializedVersion: 2
     rgba: 4294967295
-  m_fontSize: 28
-  m_fontSizeBase: 28
+  m_fontSize: 30
+  m_fontSizeBase: 30
   m_fontWeight: 400
   m_enableAutoSizing: 0
   m_fontSizeMin: 18
@@ -747,8 +747,8 @@ MonoBehaviour:
       m_Calls: []
   m_text: "E \xE9 assim que come\xE7a a hist\xF3ria do nosso her\xF3i: Lior."
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 8588b410ce388614e84d8716672fa10e, type: 2}
-  m_sharedMaterial: {fileID: -3039116685416017505, guid: 8588b410ce388614e84d8716672fa10e, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: 212e5e01bba307d4c90aa9a97986e1d5, type: 2}
+  m_sharedMaterial: {fileID: 3283131435440539505, guid: 212e5e01bba307d4c90aa9a97986e1d5, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -772,8 +772,8 @@ MonoBehaviour:
   m_faceColor:
     serializedVersion: 2
     rgba: 4294967295
-  m_fontSize: 28
-  m_fontSizeBase: 28
+  m_fontSize: 30
+  m_fontSizeBase: 30
   m_fontWeight: 400
   m_enableAutoSizing: 0
   m_fontSizeMin: 18
@@ -910,8 +910,8 @@ MonoBehaviour:
     inveja. N\xE3o suportava ver Lior sendo admirado e querido por todos enquanto
     ele pr\xF3prio vivia \xE0 sua sombra."
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 8588b410ce388614e84d8716672fa10e, type: 2}
-  m_sharedMaterial: {fileID: -3039116685416017505, guid: 8588b410ce388614e84d8716672fa10e, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: 212e5e01bba307d4c90aa9a97986e1d5, type: 2}
+  m_sharedMaterial: {fileID: 3283131435440539505, guid: 212e5e01bba307d4c90aa9a97986e1d5, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -935,8 +935,8 @@ MonoBehaviour:
   m_faceColor:
     serializedVersion: 2
     rgba: 4294967295
-  m_fontSize: 28
-  m_fontSizeBase: 28
+  m_fontSize: 30
+  m_fontSizeBase: 30
   m_fontWeight: 400
   m_enableAutoSizing: 0
   m_fontSizeMin: 18
@@ -1071,8 +1071,8 @@ MonoBehaviour:
   m_text: "At\xE9 que, certo dia, tomado pela raiva e pela inveja, o irm\xE3o de
     Lior decidiu fazer algo terr\xEDvel: acus\xE1-lo falsamente de um roubo."
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 8588b410ce388614e84d8716672fa10e, type: 2}
-  m_sharedMaterial: {fileID: -3039116685416017505, guid: 8588b410ce388614e84d8716672fa10e, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: 212e5e01bba307d4c90aa9a97986e1d5, type: 2}
+  m_sharedMaterial: {fileID: 3283131435440539505, guid: 212e5e01bba307d4c90aa9a97986e1d5, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -1096,8 +1096,8 @@ MonoBehaviour:
   m_faceColor:
     serializedVersion: 2
     rgba: 4294967295
-  m_fontSize: 28
-  m_fontSizeBase: 28
+  m_fontSize: 30
+  m_fontSizeBase: 30
   m_fontWeight: 400
   m_enableAutoSizing: 0
   m_fontSizeMin: 18
@@ -1233,8 +1233,8 @@ MonoBehaviour:
     cruel: o abandono na Grande Caverna, um lugar misterioso e temido por todos da
     regi\xE3o."
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 8588b410ce388614e84d8716672fa10e, type: 2}
-  m_sharedMaterial: {fileID: -3039116685416017505, guid: 8588b410ce388614e84d8716672fa10e, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: 212e5e01bba307d4c90aa9a97986e1d5, type: 2}
+  m_sharedMaterial: {fileID: 3283131435440539505, guid: 212e5e01bba307d4c90aa9a97986e1d5, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -1258,8 +1258,8 @@ MonoBehaviour:
   m_faceColor:
     serializedVersion: 2
     rgba: 4294967295
-  m_fontSize: 28
-  m_fontSizeBase: 28
+  m_fontSize: 30
+  m_fontSizeBase: 30
   m_fontWeight: 400
   m_enableAutoSizing: 0
   m_fontSizeMin: 18
@@ -1474,8 +1474,8 @@ MonoBehaviour:
     e querido por praticamente todos. Sua presen\xE7a era sempre bem-vinda, e conquistar
     a amizade das pessoas parecia algo natural para ele."
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 8588b410ce388614e84d8716672fa10e, type: 2}
-  m_sharedMaterial: {fileID: -3039116685416017505, guid: 8588b410ce388614e84d8716672fa10e, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: 212e5e01bba307d4c90aa9a97986e1d5, type: 2}
+  m_sharedMaterial: {fileID: 3283131435440539505, guid: 212e5e01bba307d4c90aa9a97986e1d5, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -1499,8 +1499,8 @@ MonoBehaviour:
   m_faceColor:
     serializedVersion: 2
     rgba: 4294967295
-  m_fontSize: 28
-  m_fontSizeBase: 28
+  m_fontSize: 30
+  m_fontSizeBase: 30
   m_fontWeight: 400
   m_enableAutoSizing: 0
   m_fontSizeMin: 18
@@ -1710,8 +1710,8 @@ MonoBehaviour:
   m_text: Em uma cidade bem, bem distante, existia um pequeno reinado chamado Montelac.
     Era um lugar tranquilo, onde todos se conheciam e a vida seguia em paz.
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 8588b410ce388614e84d8716672fa10e, type: 2}
-  m_sharedMaterial: {fileID: -3039116685416017505, guid: 8588b410ce388614e84d8716672fa10e, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: 212e5e01bba307d4c90aa9a97986e1d5, type: 2}
+  m_sharedMaterial: {fileID: 3283131435440539505, guid: 212e5e01bba307d4c90aa9a97986e1d5, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -1735,8 +1735,8 @@ MonoBehaviour:
   m_faceColor:
     serializedVersion: 2
     rgba: 4294967295
-  m_fontSize: 28
-  m_fontSizeBase: 28
+  m_fontSize: 30
+  m_fontSizeBase: 30
   m_fontWeight: 400
   m_enableAutoSizing: 0
   m_fontSizeMin: 18

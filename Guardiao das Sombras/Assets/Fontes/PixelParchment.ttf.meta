@@ -1,5 +1,5 @@
 fileFormatVersion: 2
-guid: 39ae790b217d6744f80edaf702d060af
+guid: 0429ba318a64a4a47a2c38d1d8738946
 TrueTypeFontImporter:
   externalObjects: {}
   serializedVersion: 4
@@ -9,7 +9,7 @@ TrueTypeFontImporter:
   characterPadding: 1
   includeFontData: 1
   fontNames:
-  - Outfit
+  - PixelParchment
   fallbackFontReferences: []
   customCharacters: 
   fontRenderingMode: 0
