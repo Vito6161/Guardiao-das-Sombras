@@ -119,10 +119,23 @@ public class Vida : MonoBehaviour
     IEnumerator Respawn()
     {
         yield return new WaitForSeconds(.5f);
-        gameObject.transform.position = respawn.position;
         vida = vidaMaxima;
         anim.SetBool("isDead", false);
         vidaAnim.SetFloat("Vida", vida);
+        try
+        {
+            gameObject.transform.position = respawn.position;
+        }
+        catch(NullReferenceException e)
+        {
+            if (SceneManager.GetSceneByName("Boss").isLoaded)
+            {
+                SceneManager.LoadScene("PreBoss");
+                SceneManager.LoadScene("UI", LoadSceneMode.Additive);
+                GetComponent<Transform>().position = new Vector3(0,0,0);
+                SceneChangerOM.Teleport();
+            }
+        }
         Debug.Log("coroutine respawn ativada");
 
     
