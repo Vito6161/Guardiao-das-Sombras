@@ -297,8 +297,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: cdcabd27727b3d04aab2b51e29f0218c, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Vida
-  vida: 1000
-  vidaMaxima: 1000
+  vida: 500
+  vidaMaxima: 500
 --- !u!114 &97816129
 MonoBehaviour:
   m_ObjectHideFlags: 0
