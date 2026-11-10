@@ -10,6 +10,8 @@ public class BossManager : MonoBehaviour
     [SerializeField] private float duracaoFlash = 1.5f;
     [SerializeField] private BossAttack boss;
 
+    private MusicManager musicManager;
+
     void OnEnable()
     {
         BossOM.bossDied += AbrirSaida;
@@ -20,6 +22,18 @@ public class BossManager : MonoBehaviour
         BossOM.bossDied -= AbrirSaida;
     }
 
+    void Start()
+    {
+        try
+        {
+            musicManager = GameObject.Find("AudioManager").GetComponent<MusicManager>();
+        }
+        catch(Exception ex)
+        {
+            Debug.Log("AudioManager não encontrado");
+        }
+    }
+
     void OnTriggerEnter2D(Collider2D other)
     {
         if(other.CompareTag("Player"))
@@ -27,6 +41,11 @@ public class BossManager : MonoBehaviour
             gridEntrada.SetActive(true);
             BossManagerOM.PlayerInArena();
             boss.StartBoss();
+
+            if(musicManager != null)
+            {
+                musicManager.StartBossMusic();
+            }
         }
     }
 
@@ -35,6 +54,11 @@ public class BossManager : MonoBehaviour
         gridSaida.SetActive(false);
         Destroy(GameObject.Find("Odran"));
         StartCoroutine(FlashEffect());
+
+        if(musicManager != null)
+        {
+            musicManager.StopBossMusic();
+        }
     }
 
     private IEnumerator FlashEffect()

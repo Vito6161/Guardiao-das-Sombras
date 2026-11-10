@@ -1,14 +1,57 @@
 using UnityEngine;
+using UnityEngine.SceneManagement;
 using System.Collections;
 
 public class MusicManager : MonoBehaviour
 {
     public AudioSource musicaFase1;
     public AudioSource musicaFase2;
+    public AudioSource musicaAdaptativaVertical;
 
     public float duracaoFade = 2f;
 
     private bool trocandoMusica = false;
+
+    void OnEnable()
+    {
+        VidaOM.respawned += StopBossMusic;
+    }
+
+    void OnDisable()
+    {
+        VidaOM.respawned -= StopBossMusic;
+    }
+
+    void Start()
+    {
+        for (int i = 0; i < SceneManager.sceneCount; i++)
+        {
+            string nome = SceneManager.GetSceneAt(i).name;
+
+            if (nome.StartsWith("C3") || nome.StartsWith("Pre"))
+            {
+                musicaFase1.volume = 0f;
+                musicaFase1.Stop();
+
+                musicaFase2.volume = 1f;
+                musicaFase2.Play();
+            }
+        }
+    }
+
+    public void StartBossMusic()
+    {
+        musicaAdaptativaVertical.Play();
+        musicaAdaptativaVertical.volume = 1f;
+
+        musicaFase2.volume = 0.75f;
+    }
+
+    public void StopBossMusic()
+    {
+        musicaAdaptativaVertical.Stop();
+        musicaAdaptativaVertical.volume = 0f;
+    }
 
     public void TrocarParaFase2()
     {

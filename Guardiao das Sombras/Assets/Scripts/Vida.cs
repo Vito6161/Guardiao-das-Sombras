@@ -134,11 +134,23 @@ public class Vida : MonoBehaviour
                 SceneManager.LoadScene("UI", LoadSceneMode.Additive);
                 GetComponent<Transform>().position = new Vector3(0,0,0);
                 SceneChangerOM.Teleport();
+
+                VidaOM.OnRespawned();
             }
         }
         Debug.Log("coroutine respawn ativada");
 
     
         //anim.Play("Clareando");
+    }
+}
+
+public class VidaOM
+{
+    public static event Action respawned;
+
+    public static void OnRespawned()
+    {
+        respawned?.Invoke();
     }
 }
