@@ -103,6 +103,7 @@ public class FinalManager : MonoBehaviour
 
     void ApagarCenas()
     {
+        
         GameManager manager = GameObject.Find("GameManager").GetComponent<GameManager>();
 
         foreach(GameObject x in manager.persistentData)

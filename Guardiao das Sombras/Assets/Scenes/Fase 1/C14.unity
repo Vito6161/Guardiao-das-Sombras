@@ -408028,7 +408028,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 8036358215855804869, guid: e1930f71d4bd12a40bd3420b4f0bdde0, type: 3}
       propertyPath: m_IsActive
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 8377344658250470177, guid: e1930f71d4bd12a40bd3420b4f0bdde0, type: 3}
       propertyPath: respawn
@@ -408611,6 +408611,10 @@ PrefabInstance:
     - target: {fileID: 2718657986680271936, guid: 55a3d86d0e2ec6642b65e6dbef64e552, type: 3}
       propertyPath: m_Name
       value: Teleporte
+      objectReference: {fileID: 0}
+    - target: {fileID: 2718657986680271936, guid: 55a3d86d0e2ec6642b65e6dbef64e552, type: 3}
+      propertyPath: m_IsActive
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 5702675138290122489, guid: 55a3d86d0e2ec6642b65e6dbef64e552, type: 3}
       propertyPath: proximaCena
