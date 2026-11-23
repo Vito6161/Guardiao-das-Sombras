@@ -1,12 +1,15 @@
 using UnityEngine;
 
+
+
 public class Parallax : MonoBehaviour
 {
     private float lenght, startposx, startposy;
 
     public GameObject cam;
     public float parallaxEffect;
-    
+
+
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
@@ -15,6 +18,9 @@ public class Parallax : MonoBehaviour
         lenght = GetComponent<SpriteRenderer>().bounds.size.x;
         cam = GameObject.FindGameObjectWithTag("MainCamera");
     }
+
+
+
 
     // Update is called once per frame
     void FixedUpdate()

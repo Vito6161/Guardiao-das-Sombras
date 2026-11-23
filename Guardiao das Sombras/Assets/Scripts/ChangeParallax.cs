@@ -15,6 +15,12 @@ public class ChangeParallax : MonoBehaviour
         SceneManager.sceneLoaded -= DetectarCena;
     }
 
+    void Start()
+    {
+        AlterarOpacidade(parallax, 1f);
+        AlterarOpacidade(parallaxGeodo, 0f);
+    }
+
     private void DetectarCena(Scene cena, LoadSceneMode mode)
     {
         for (int i = 0; i < SceneManager.sceneCount; i++)
@@ -23,10 +29,25 @@ public class ChangeParallax : MonoBehaviour
 
             if (nome.StartsWith("C3"))
             {
-                RemoverParallax();
+                //RemoverParallax();
+
+                AlterarOpacidade(parallax, 0f);
+                AlterarOpacidade(parallaxGeodo, 1f);
             }
         }
 
+    }
+
+    void AlterarOpacidade(GameObject objeto, float opacidade)
+    {
+        SpriteRenderer[] sprites = objeto.GetComponentsInChildren<SpriteRenderer>(true);
+
+        foreach (SpriteRenderer sprite in sprites)
+        {
+            Color cor = sprite.color;
+            cor.a = opacidade;
+            sprite.color = cor;
+        }
     }
 
     void RemoverParallax()
