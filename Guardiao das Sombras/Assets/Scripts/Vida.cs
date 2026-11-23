@@ -126,7 +126,7 @@ public class Vida : MonoBehaviour
         {
             gameObject.transform.position = respawn.position;
         }
-        catch(NullReferenceException e)
+        catch(Exception e)
         {
             if (SceneManager.GetSceneByName("Boss").isLoaded)
             {
