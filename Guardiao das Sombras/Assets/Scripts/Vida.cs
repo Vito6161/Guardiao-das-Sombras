@@ -15,6 +15,8 @@ public class Vida : MonoBehaviour
     private Rigidbody2D rb;
     private SpriteRenderer sr;
     private Animator vidaAnim => GameObject.FindWithTag("BarraDeVida").GetComponent<Animator>();
+    public bool paradinha = false, isMorrendo = false;
+    public float delayParadinha;
 
     void Start()
     {
@@ -54,8 +56,16 @@ public class Vida : MonoBehaviour
         }  
 
         StartCoroutine(MudarCor());
+        StartCoroutine(Paradinha()); 
 
         //Debug.Log($"{gameObject} recebeu {quantidade} de dano");
+    }
+
+    IEnumerator Paradinha()
+    {
+        paradinha = true;
+        yield return new WaitForSeconds(delayParadinha);
+        paradinha = false;
     }
 
 
@@ -86,6 +96,7 @@ public class Vida : MonoBehaviour
 
     public void Morte()
     {
+        isMorrendo = true;
         anim.SetBool("isDead", true);
     }
 
@@ -98,6 +109,7 @@ public class Vida : MonoBehaviour
         else 
         {
             Destroy(gameObject);
+            isMorrendo = false;
         }
     }
 
@@ -138,6 +150,7 @@ public class Vida : MonoBehaviour
                 VidaOM.OnRespawned();
             }
         }
+        isMorrendo = false;
         Debug.Log("coroutine respawn ativada");
 
     

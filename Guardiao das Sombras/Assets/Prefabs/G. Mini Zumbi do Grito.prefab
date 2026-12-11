@@ -443,6 +443,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   vida: 70
   vidaMaxima: 70
+  paradinha: 0
+  delayParadinha: 0.5
 --- !u!114 &2608244588679523463
 MonoBehaviour:
   m_ObjectHideFlags: 0

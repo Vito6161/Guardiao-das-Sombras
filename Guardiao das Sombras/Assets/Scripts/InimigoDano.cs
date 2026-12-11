@@ -20,10 +20,10 @@ public class InimigoDano : MonoBehaviour
 
     private Animator anim => gameObject.GetComponent<Animator>();
 
-
-
     private float delay = 1f;
     private float contador;
+
+    private bool isMorrendo => GetComponent<Vida>().isMorrendo;
 
     void Start()
     {
@@ -78,6 +78,8 @@ public class InimigoDano : MonoBehaviour
 
     void CausarDano() //função dos inimios
     {
+        if(isMorrendo)
+            return;
 
         vida.setVida(dano);
         

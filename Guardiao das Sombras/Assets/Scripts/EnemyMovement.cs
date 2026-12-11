@@ -15,6 +15,8 @@ public class EnemyMovement : MonoBehaviour
     [SerializeField] private Transform patrulha2;
     [SerializeField] private bool voa;
     [SerializeField] private TriggerArea colliderArea;
+    private bool parada => GetComponent<Vida>().paradinha;
+    private bool isMorrendo => GetComponent<Vida>().isMorrendo;
 
 
     private bool isPerseguindo = false;
@@ -113,11 +115,11 @@ public class EnemyMovement : MonoBehaviour
 
     public void Andar(Vector2 position, Vector2 direção, float vel)
     {
-        if(!dano.isAtacando)
+        if(!dano.isAtacando && !parada && !isMorrendo)
         {
             transform.position = Vector2.MoveTowards(position, direção, vel);
         }
-        else
+        else if (dano.isAtacando)
         {
             dano.paradinha -= Time.deltaTime;
 
@@ -125,6 +127,10 @@ public class EnemyMovement : MonoBehaviour
             {
                 dano.isAtacando = false;
             }
+        }
+        else
+        {
+            return;
         }
     }
 

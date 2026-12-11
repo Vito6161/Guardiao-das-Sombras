@@ -174,8 +174,10 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: cdcabd27727b3d04aab2b51e29f0218c, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  vida: 100
-  vidaMaxima: 100
+  vida: 75
+  vidaMaxima: 75
+  paradinha: 0
+  delayParadinha: 0.5
 --- !u!114 &9134835210147542177
 MonoBehaviour:
   m_ObjectHideFlags: 0

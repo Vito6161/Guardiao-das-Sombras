@@ -11,6 +11,8 @@ public class PlayerMovement : MonoBehaviour
     private Transform transform;
     private float movement;
 
+    private bool isMorrendo => GetComponent<Vida>().isMorrendo;
+
     private int circleSize = 10;
     private int direction = 1;
 
@@ -80,6 +82,9 @@ public class PlayerMovement : MonoBehaviour
 
     void Andar()
     {
+        if(isMorrendo)
+            return;
+
         rb.linearVelocity = new Vector2(movement * speed, rb.linearVelocityY);
 
         if(movement == 0) //define os parametros para as animações
