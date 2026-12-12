@@ -247,6 +247,22 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 5202567908204409402, guid: e1930f71d4bd12a40bd3420b4f0bdde0, type: 3}
+      propertyPath: coyoteTime
+      value: 0.2
+      objectReference: {fileID: 0}
+    - target: {fileID: 5202567908204409402, guid: e1930f71d4bd12a40bd3420b4f0bdde0, type: 3}
+      propertyPath: circleRadius
+      value: 0.17
+      objectReference: {fileID: 0}
+    - target: {fileID: 5363616951217496624, guid: e1930f71d4bd12a40bd3420b4f0bdde0, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 0.205
+      objectReference: {fileID: 0}
+    - target: {fileID: 5363616951217496624, guid: e1930f71d4bd12a40bd3420b4f0bdde0, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: -1.246
+      objectReference: {fileID: 0}
     - target: {fileID: 6671490125375977324, guid: e1930f71d4bd12a40bd3420b4f0bdde0, type: 3}
       propertyPath: m_LocalPosition.x
       value: -14.1

@@ -25,6 +25,13 @@ public class PlayerMovement : MonoBehaviour
 
     private bool pulou;
 
+    [Header("Coyote Time e Jump Buffer")]
+    [SerializeField] private float coyoteTime;
+    [SerializeField] private float jumpBufferTime;
+
+    private float coyoteCounter;
+    private float jumpBufferCounter;
+
     [Header("Animação")]
     [SerializeField] private Animator anim;
 
@@ -55,10 +62,36 @@ public class PlayerMovement : MonoBehaviour
     
     void Update()
     {
-        movement = Input.GetAxisRaw("Horizontal"); // Verifica a direção para andar
+        movement = Input.GetAxisRaw("Horizontal");
 
-        if(Input.GetKeyDown(KeyCode.Space) && Groundcheck()) Pulo(); // verifica o pulo
+        // Jump Buffer
+        if (Input.GetKeyDown(KeyCode.Space))
+        {
+            jumpBufferCounter = jumpBufferTime;
+        }
+        else
+        {
+            jumpBufferCounter -= Time.deltaTime;
+        }
 
+        // Coyote Time
+        if (Groundcheck())
+        {
+            coyoteCounter = coyoteTime;
+        }
+        else
+        {
+            coyoteCounter -= Time.deltaTime;
+        }
+
+        // Verifica se pode pular
+        if (jumpBufferCounter > 0 && coyoteCounter > 0)
+        {
+            Pulo();
+
+            jumpBufferCounter = 0;
+            coyoteCounter = 0;
+        }
     }
 
     void FixedUpdate()
