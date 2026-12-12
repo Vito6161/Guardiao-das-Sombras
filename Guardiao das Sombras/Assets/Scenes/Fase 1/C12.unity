@@ -160,7 +160,7 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 1905336140811970690, guid: 2df4bdd14bc7eb7428d7dcb2bea68ac0, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 58.49
+      value: 59.07
       objectReference: {fileID: 0}
     - target: {fileID: 1905336140811970690, guid: 2df4bdd14bc7eb7428d7dcb2bea68ac0, type: 3}
       propertyPath: m_LocalPosition.y
@@ -437,63 +437,6 @@ PrefabInstance:
     - target: {fileID: 5516808288681339441, guid: 2df4bdd14bc7eb7428d7dcb2bea68ac0, type: 3}
       propertyPath: m_Name
       value: Estalactite (16)
-      objectReference: {fileID: 0}
-    m_RemovedComponents: []
-    m_RemovedGameObjects: []
-    m_AddedGameObjects: []
-    m_AddedComponents: []
-  m_SourcePrefab: {fileID: 100100000, guid: 2df4bdd14bc7eb7428d7dcb2bea68ac0, type: 3}
---- !u!1001 &468605973
-PrefabInstance:
-  m_ObjectHideFlags: 0
-  serializedVersion: 2
-  m_Modification:
-    serializedVersion: 3
-    m_TransformParent: {fileID: 0}
-    m_Modifications:
-    - target: {fileID: 1905336140811970690, guid: 2df4bdd14bc7eb7428d7dcb2bea68ac0, type: 3}
-      propertyPath: m_LocalPosition.x
-      value: 55.18
-      objectReference: {fileID: 0}
-    - target: {fileID: 1905336140811970690, guid: 2df4bdd14bc7eb7428d7dcb2bea68ac0, type: 3}
-      propertyPath: m_LocalPosition.y
-      value: -4.815551
-      objectReference: {fileID: 0}
-    - target: {fileID: 1905336140811970690, guid: 2df4bdd14bc7eb7428d7dcb2bea68ac0, type: 3}
-      propertyPath: m_LocalPosition.z
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 1905336140811970690, guid: 2df4bdd14bc7eb7428d7dcb2bea68ac0, type: 3}
-      propertyPath: m_LocalRotation.w
-      value: 1
-      objectReference: {fileID: 0}
-    - target: {fileID: 1905336140811970690, guid: 2df4bdd14bc7eb7428d7dcb2bea68ac0, type: 3}
-      propertyPath: m_LocalRotation.x
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 1905336140811970690, guid: 2df4bdd14bc7eb7428d7dcb2bea68ac0, type: 3}
-      propertyPath: m_LocalRotation.y
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 1905336140811970690, guid: 2df4bdd14bc7eb7428d7dcb2bea68ac0, type: 3}
-      propertyPath: m_LocalRotation.z
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 1905336140811970690, guid: 2df4bdd14bc7eb7428d7dcb2bea68ac0, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.x
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 1905336140811970690, guid: 2df4bdd14bc7eb7428d7dcb2bea68ac0, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.y
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 1905336140811970690, guid: 2df4bdd14bc7eb7428d7dcb2bea68ac0, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.z
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 5516808288681339441, guid: 2df4bdd14bc7eb7428d7dcb2bea68ac0, type: 3}
-      propertyPath: m_Name
-      value: Estalactite (9)
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -941,7 +884,7 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 1905336140811970690, guid: 2df4bdd14bc7eb7428d7dcb2bea68ac0, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 53.527306
+      value: 54.2
       objectReference: {fileID: 0}
     - target: {fileID: 1905336140811970690, guid: 2df4bdd14bc7eb7428d7dcb2bea68ac0, type: 3}
       propertyPath: m_LocalPosition.y
@@ -1153,7 +1096,7 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 1905336140811970690, guid: 2df4bdd14bc7eb7428d7dcb2bea68ac0, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 48.53976
+      value: 48.36
       objectReference: {fileID: 0}
     - target: {fileID: 1905336140811970690, guid: 2df4bdd14bc7eb7428d7dcb2bea68ac0, type: 3}
       propertyPath: m_LocalPosition.y
@@ -1251,63 +1194,6 @@ PrefabInstance:
     - target: {fileID: 5516808288681339441, guid: 2df4bdd14bc7eb7428d7dcb2bea68ac0, type: 3}
       propertyPath: m_Name
       value: Estalactite (1)
-      objectReference: {fileID: 0}
-    m_RemovedComponents: []
-    m_RemovedGameObjects: []
-    m_AddedGameObjects: []
-    m_AddedComponents: []
-  m_SourcePrefab: {fileID: 100100000, guid: 2df4bdd14bc7eb7428d7dcb2bea68ac0, type: 3}
---- !u!1001 &1797870955
-PrefabInstance:
-  m_ObjectHideFlags: 0
-  serializedVersion: 2
-  m_Modification:
-    serializedVersion: 3
-    m_TransformParent: {fileID: 0}
-    m_Modifications:
-    - target: {fileID: 1905336140811970690, guid: 2df4bdd14bc7eb7428d7dcb2bea68ac0, type: 3}
-      propertyPath: m_LocalPosition.x
-      value: 45.166233
-      objectReference: {fileID: 0}
-    - target: {fileID: 1905336140811970690, guid: 2df4bdd14bc7eb7428d7dcb2bea68ac0, type: 3}
-      propertyPath: m_LocalPosition.y
-      value: -4.7814727
-      objectReference: {fileID: 0}
-    - target: {fileID: 1905336140811970690, guid: 2df4bdd14bc7eb7428d7dcb2bea68ac0, type: 3}
-      propertyPath: m_LocalPosition.z
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 1905336140811970690, guid: 2df4bdd14bc7eb7428d7dcb2bea68ac0, type: 3}
-      propertyPath: m_LocalRotation.w
-      value: 1
-      objectReference: {fileID: 0}
-    - target: {fileID: 1905336140811970690, guid: 2df4bdd14bc7eb7428d7dcb2bea68ac0, type: 3}
-      propertyPath: m_LocalRotation.x
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 1905336140811970690, guid: 2df4bdd14bc7eb7428d7dcb2bea68ac0, type: 3}
-      propertyPath: m_LocalRotation.y
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 1905336140811970690, guid: 2df4bdd14bc7eb7428d7dcb2bea68ac0, type: 3}
-      propertyPath: m_LocalRotation.z
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 1905336140811970690, guid: 2df4bdd14bc7eb7428d7dcb2bea68ac0, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.x
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 1905336140811970690, guid: 2df4bdd14bc7eb7428d7dcb2bea68ac0, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.y
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 1905336140811970690, guid: 2df4bdd14bc7eb7428d7dcb2bea68ac0, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.z
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 5516808288681339441, guid: 2df4bdd14bc7eb7428d7dcb2bea68ac0, type: 3}
-      propertyPath: m_Name
-      value: Estalactite (3)
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -106835,9 +106721,7 @@ SceneRoots:
   - {fileID: 288864063}
   - {fileID: 1718660245}
   - {fileID: 2027082947}
-  - {fileID: 1797870955}
   - {fileID: 1518943289}
-  - {fileID: 468605973}
   - {fileID: 47724113}
   - {fileID: 647473195}
   - {fileID: 311561589}

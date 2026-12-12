@@ -25,7 +25,7 @@ Transform:
   m_GameObject: {fileID: 5943192953110138112}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 1.115, y: -0.101, z: 0}
+  m_LocalPosition: {x: 1.78, y: -0.101, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -147,7 +147,7 @@ Rigidbody2D:
   m_Mass: 1
   m_LinearDamping: 0
   m_AngularDamping: 0.05
-  m_GravityScale: 1
+  m_GravityScale: 1.5
   m_Material: {fileID: 0}
   m_IncludeLayers:
     serializedVersion: 2
@@ -178,7 +178,7 @@ MonoBehaviour:
   recuoDireita: 0
   anim: {fileID: 8502798882726539600}
   speed: 10
-  jumpForce: 6.7
+  jumpForce: 9
   circleRadius: 0.15
   colliderCheck: {fileID: 5363616951217496624}
   ground:
@@ -218,17 +218,17 @@ BoxCollider2D:
   m_UsedByEffector: 0
   m_CompositeOperation: 0
   m_CompositeOrder: 0
-  m_Offset: {x: 0.09567845, y: 0.0102033615}
+  m_Offset: {x: 0.13586807, y: -0.013836861}
   m_SpriteTilingProperty:
     border: {x: 0, y: 0, z: 0, w: 0}
     pivot: {x: 0.5, y: 0.5}
-    oldSize: {x: 1.48, y: 2.4}
+    oldSize: {x: 1.6444445, y: 2.6666667}
     newSize: {x: 1, y: 1}
     adaptiveTilingThreshold: 0.5
     drawMode: 0
     adaptiveTiling: 0
   m_AutoTiling: 0
-  m_Size: {x: 1.2886431, y: 2.3795934}
+  m_Size: {x: 1.0775528, y: 2.6257806}
   m_EdgeRadius: 0
 --- !u!95 &8502798882726539600
 Animator:
@@ -267,7 +267,7 @@ MonoBehaviour:
   anim: {fileID: 8502798882726539600}
   dano: 25
   meleeCheck: {fileID: 1210240115913692786}
-  tamanhoDetector: 0.94
+  tamanhoDetector: 1.43
   layerInimigos:
     serializedVersion: 2
     m_Bits: 128
@@ -287,6 +287,10 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Vida
   vida: 6
   vidaMaxima: 6
+  paradinha: 0
+  isMorrendo: 0
+  delayParadinha: 0
+  tempoInvencivel: 1.2
 --- !u!1 &8199042791962159331
 GameObject:
   m_ObjectHideFlags: 0
@@ -410,7 +414,7 @@ Transform:
   m_GameObject: {fileID: 8878621649806630027}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0.16, y: -1.132, z: 0}
+  m_LocalPosition: {x: 0.16, y: -1.3, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []

@@ -23,7 +23,7 @@ public class InimigoDano : MonoBehaviour
     private float delay = 1f;
     private float contador;
 
-    private bool isMorrendo => GetComponent<Vida>().isMorrendo;
+    private bool isMorrendo;
 
     void Start()
     {
@@ -32,13 +32,26 @@ public class InimigoDano : MonoBehaviour
         move = player.GetComponent<PlayerMovement>();
 
         temp = paradinha;
+
     }
 
     void OnCollisionEnter2D(Collision2D other)
     {
-        if(other.gameObject.tag == "Player")
+        if(GetComponent<Vida>())
         {
-            try { anim.Play("Attack"); }
+            isMorrendo = GetComponent<Vida>().isMorrendo;
+        }
+        else
+        {
+            isMorrendo = false;
+        }
+
+        if(other.gameObject.tag == "Player" && !isMorrendo)
+        {
+            try 
+            { 
+                anim.Play("Attack");
+            }
             catch(Exception ex) { Debug.Log("Animação de ataque não encontrada"); }
 
             CausarDano();
@@ -47,9 +60,21 @@ public class InimigoDano : MonoBehaviour
 
     void OnTriggerEnter2D(Collider2D other)
     {
-        if(other.gameObject.tag == "Player" && isTrigger)
+        if(GetComponent<Vida>())
         {
-            try { anim.Play("Attack"); }
+            isMorrendo = GetComponent<Vida>().isMorrendo;
+        }
+        else
+        {
+            isMorrendo = false;
+        }
+
+        if(other.gameObject.tag == "Player" && isTrigger && !isMorrendo)
+        {
+            try 
+            {
+                anim.Play("Attack");
+            }
             catch(Exception ex) { Debug.Log("Animação de ataque não encontrada"); }
 
             CausarDano();
@@ -58,9 +83,21 @@ public class InimigoDano : MonoBehaviour
 
     void OnTriggerStay2D(Collider2D other)
     {
-        if(other.gameObject.tag == "Player" && isTrigger && contador == 0)
+        if(GetComponent<Vida>())
         {
-            try { anim.Play("Attack"); }
+            isMorrendo = GetComponent<Vida>().isMorrendo;
+        }
+        else
+        {
+            isMorrendo = false;
+        }
+
+        if(other.gameObject.tag == "Player" && isTrigger && contador == 0 && !isMorrendo)
+        {
+            try 
+            {
+                anim.Play("Attack");
+            }
             catch(Exception ex) { Debug.Log("Animação de ataque não encontrada"); }
             
             CausarDano();

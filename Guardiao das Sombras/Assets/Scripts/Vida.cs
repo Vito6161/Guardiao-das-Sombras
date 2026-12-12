@@ -17,6 +17,8 @@ public class Vida : MonoBehaviour
     private Animator vidaAnim => GameObject.FindWithTag("BarraDeVida").GetComponent<Animator>();
     public bool paradinha = false, isMorrendo = false;
     public float delayParadinha;
+    private bool isInvencivel = false;
+    public float tempoInvencivel;
 
     void Start()
     {
@@ -39,6 +41,11 @@ public class Vida : MonoBehaviour
 
     public void setVida(int quantidade)
     {
+        if(isInvencivel)
+            return;
+
+        StartCoroutine(Invencibilidade());
+
         vida -= quantidade;
 
         sr.color = Color.red;
@@ -59,6 +66,18 @@ public class Vida : MonoBehaviour
         StartCoroutine(Paradinha()); 
 
         //Debug.Log($"{gameObject} recebeu {quantidade} de dano");
+    }
+
+    IEnumerator Invencibilidade()
+    {
+        if(gameObject.CompareTag("Player"))
+        {
+            isInvencivel = true;
+        }
+
+        yield return new WaitForSeconds(tempoInvencivel);
+
+        isInvencivel = false;
     }
 
     IEnumerator Paradinha()

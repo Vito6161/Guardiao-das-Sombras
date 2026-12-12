@@ -143,6 +143,9 @@ public class EnemyMovement : MonoBehaviour
 
     public void Virar(float direção)
     {
+        if(isMorrendo)
+            return;
+            
         if(transform.position.x < direção && transform.localScale.x < 0)
         {
             Vector3 scale = transform.localScale;
