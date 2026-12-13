@@ -176,10 +176,12 @@ MonoBehaviour:
   recuoTempo: 0.2
   isRecuando: 0
   recuoDireita: 0
+  coyoteTime: 0.2
+  jumpBufferTime: 0.15
   anim: {fileID: 8502798882726539600}
   speed: 10
   jumpForce: 9
-  circleRadius: 0.15
+  circleRadius: 0.24
   colliderCheck: {fileID: 5363616951217496624}
   ground:
     serializedVersion: 2
@@ -291,6 +293,7 @@ MonoBehaviour:
   isMorrendo: 0
   delayParadinha: 0
   tempoInvencivel: 1.2
+  animRespawn: {fileID: 6474634022094237415}
 --- !u!1 &8199042791962159331
 GameObject:
   m_ObjectHideFlags: 0
@@ -414,7 +417,7 @@ Transform:
   m_GameObject: {fileID: 8878621649806630027}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0.16, y: -1.3, z: 0}
+  m_LocalPosition: {x: 0.205, y: -1.246, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -513,7 +516,7 @@ MonoBehaviour:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 8965671260675649106}
-  m_Enabled: 1
+  m_Enabled: 0
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: dc42784cf147c0c48a680349fa168899, type: 3}
   m_Name: 

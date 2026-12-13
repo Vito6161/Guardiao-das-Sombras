@@ -34,6 +34,8 @@ public class BossAttack : MonoBehaviour
     [Header("Ataque de Projeteis")]
     [SerializeField] private GameObject prefabProjetil;
     [SerializeField] private Transform pontoSpawn;
+    [SerializeField] private ParticleSystem antecipacao;
+    [SerializeField] private float antecipacaoTime;
 
     [Header("Ataque em Area")]
     [SerializeField] private float raioAtaque = 3f;
@@ -84,12 +86,12 @@ public class BossAttack : MonoBehaviour
                     break;
 
                 case BossState.Projeteis:
-                    AtaqueProjeteis();
+                    yield return StartCoroutine(Projeteis());
                     break;
 
                 case BossState.AtaqueArea:
-                yield return StartCoroutine(AtaqueEmArea());
-                break;
+                    yield return StartCoroutine(AtaqueEmArea());
+                    break;
             }
 
             estadoAtual = BossState.Aguardando;
@@ -169,6 +171,17 @@ public class BossAttack : MonoBehaviour
 
         // Projetil para a direita
         CriarProjetil(posicaoSpawn, 1);
+    }
+
+    IEnumerator Projeteis()
+    {
+        antecipacao.Play();
+
+        yield return new WaitForSeconds(antecipacaoTime);
+
+        antecipacao.Stop(true, ParticleSystemStopBehavior.StopEmittingAndClear);
+
+        AtaqueProjeteis();
     }
 
     void CriarProjetil(Vector3 posicao, float direcao)

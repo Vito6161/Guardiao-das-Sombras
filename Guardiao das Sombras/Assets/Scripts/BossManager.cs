@@ -9,6 +9,8 @@ public class BossManager : MonoBehaviour
     [SerializeField] private Image mortePanel;
     [SerializeField] private float duracaoFlash = 1.5f;
     [SerializeField] private BossAttack boss;
+    [SerializeField] private Slider bossBar;
+    private int vida;
 
     private MusicManager musicManager;
 
@@ -34,11 +36,26 @@ public class BossManager : MonoBehaviour
         }
     }
 
+    void Update()
+    {
+        try
+        {
+            vida = boss.gameObject.GetComponent<Vida>().vida;
+        }
+        catch (Exception ex)
+        {
+            return;
+        }
+        
+        bossBar.value = vida;
+    }
+
     void OnTriggerEnter2D(Collider2D other)
     {
         if(other.CompareTag("Player"))
         {
             gridEntrada.SetActive(true);
+            BossBar(true);
             BossManagerOM.PlayerInArena();
             boss.StartBoss();
 
@@ -49,8 +66,14 @@ public class BossManager : MonoBehaviour
         }
     }
 
+    void BossBar(bool state)
+    {
+        bossBar.gameObject.SetActive(state);
+    }
+
     void AbrirSaida()
     {
+        BossBar(false);
         gridSaida.SetActive(false);
         Destroy(GameObject.Find("Odran"));
         StartCoroutine(FlashEffect());

@@ -19,6 +19,7 @@ public class Vida : MonoBehaviour
     public float delayParadinha;
     private bool isInvencivel = false;
     public float tempoInvencivel;
+    public Animator animRespawn;
 
     void Start()
     {
@@ -100,7 +101,7 @@ public class Vida : MonoBehaviour
         yield return new WaitForSeconds(0.3f);
         if(gameObject.CompareTag("Player")) vidaAnim.SetFloat("Vida", vida);
     }
-
+  
     public void AtualizarBarra()
     {
         if(gameObject.CompareTag("Player")) vidaAnim.SetFloat("Vida", vida);
@@ -123,6 +124,7 @@ public class Vida : MonoBehaviour
     {
         if(gameObject.CompareTag("Player"))
         {
+            animRespawn.Play("Escurecendo");
             StartCoroutine(Respawn());
         }
         else 
