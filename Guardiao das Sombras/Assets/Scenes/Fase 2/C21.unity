@@ -265955,6 +265955,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 665563882746587882, guid: 48e1023fa6cb4e94aaea50b4bda2604c, type: 3}
+      propertyPath: m_IsActive
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 1277057149896438175, guid: 48e1023fa6cb4e94aaea50b4bda2604c, type: 3}
       propertyPath: m_LocalPosition.x
       value: 30.357155
@@ -265995,9 +265999,53 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 1378934513194963292, guid: 48e1023fa6cb4e94aaea50b4bda2604c, type: 3}
+      propertyPath: m_AnchoredPosition.x
+      value: 24
+      objectReference: {fileID: 0}
+    - target: {fileID: 1378934513194963292, guid: 48e1023fa6cb4e94aaea50b4bda2604c, type: 3}
+      propertyPath: m_AnchoredPosition.y
+      value: 180
+      objectReference: {fileID: 0}
+    - target: {fileID: 1608512575889700517, guid: 48e1023fa6cb4e94aaea50b4bda2604c, type: 3}
+      propertyPath: m_SizeDelta.x
+      value: 1740
+      objectReference: {fileID: 0}
+    - target: {fileID: 1608512575889700517, guid: 48e1023fa6cb4e94aaea50b4bda2604c, type: 3}
+      propertyPath: m_SizeDelta.y
+      value: 344
+      objectReference: {fileID: 0}
+    - target: {fileID: 1608512575889700517, guid: 48e1023fa6cb4e94aaea50b4bda2604c, type: 3}
+      propertyPath: m_AnchoredPosition.x
+      value: 0.000030517578
+      objectReference: {fileID: 0}
+    - target: {fileID: 1608512575889700517, guid: 48e1023fa6cb4e94aaea50b4bda2604c, type: 3}
+      propertyPath: m_AnchoredPosition.y
+      value: 208
+      objectReference: {fileID: 0}
+    - target: {fileID: 1818298440512773958, guid: 48e1023fa6cb4e94aaea50b4bda2604c, type: 3}
+      propertyPath: m_SizeDelta.x
+      value: 1740
+      objectReference: {fileID: 0}
+    - target: {fileID: 1818298440512773958, guid: 48e1023fa6cb4e94aaea50b4bda2604c, type: 3}
+      propertyPath: m_SizeDelta.y
+      value: 344
+      objectReference: {fileID: 0}
+    - target: {fileID: 1818298440512773958, guid: 48e1023fa6cb4e94aaea50b4bda2604c, type: 3}
+      propertyPath: m_AnchoredPosition.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1818298440512773958, guid: 48e1023fa6cb4e94aaea50b4bda2604c, type: 3}
+      propertyPath: m_AnchoredPosition.y
+      value: 208
+      objectReference: {fileID: 0}
     - target: {fileID: 4368188748239453509, guid: 48e1023fa6cb4e94aaea50b4bda2604c, type: 3}
       propertyPath: m_Name
       value: Fragmento 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 7186977983869571130, guid: 48e1023fa6cb4e94aaea50b4bda2604c, type: 3}
+      propertyPath: m_IsActive
+      value: 0
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
