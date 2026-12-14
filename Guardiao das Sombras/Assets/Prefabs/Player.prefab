@@ -180,7 +180,7 @@ MonoBehaviour:
   jumpBufferTime: 0.15
   anim: {fileID: 8502798882726539600}
   speed: 10
-  jumpForce: 9
+  jumpForce: 11.5
   circleRadius: 0.24
   colliderCheck: {fileID: 5363616951217496624}
   ground:

@@ -118,6 +118,11 @@ public class Vida : MonoBehaviour
     {
         isMorrendo = true;
         anim.SetBool("isDead", true);
+        if(!CompareTag("Player")) 
+        {
+            GetComponent<Collider2D>().isTrigger = true;
+            GetComponent<Rigidbody2D>().simulated = false;
+        }
     }
 
     public void DestroyObject()

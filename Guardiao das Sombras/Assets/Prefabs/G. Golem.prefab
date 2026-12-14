@@ -177,7 +177,10 @@ MonoBehaviour:
   vida: 75
   vidaMaxima: 75
   paradinha: 0
-  delayParadinha: 0.5
+  isMorrendo: 0
+  delayParadinha: 0.65
+  tempoInvencivel: 0
+  animRespawn: {fileID: 0}
 --- !u!114 &9134835210147542177
 MonoBehaviour:
   m_ObjectHideFlags: 0

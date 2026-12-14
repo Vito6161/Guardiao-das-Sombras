@@ -5147,8 +5147,8 @@ Transform:
   m_GameObject: {fileID: 7406066817637763277}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: -3.4604874, y: 2.3556237, z: -0.037209984}
-  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_LocalPosition: {x: -3.3078, y: 2.6091, z: -0.037209984}
+  m_LocalScale: {x: 1.3054, y: 1.3054, z: 1.3054}
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 8056636808717858521}
@@ -5282,7 +5282,7 @@ MonoBehaviour:
   vidaMaxima: 70
   paradinha: 0
   isMorrendo: 0
-  delayParadinha: 0.5
+  delayParadinha: 0.65
   tempoInvencivel: 0
   animRespawn: {fileID: 0}
 --- !u!114 &2608244588679523463
